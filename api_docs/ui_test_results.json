@@ -1,0 +1,21 @@
+{
+  "tested_at": "2026-11-20T08:04:38.232014+05:30",
+  "ui_rendered": true,
+  "documented_operations": 22,
+  "server_selected": "http://127.0.0.1:58831",
+  "actual_try_it_out_requests": [
+    {
+      "path": "/api/metadata/latest-year",
+      "status": 200,
+      "rows": null
+    },
+    {
+      "path": "/api/actual-system-dispatch",
+      "status": 200,
+      "rows": 3744
+    }
+  ],
+  "browser_console_errors": [],
+  "cors_errors": false,
+  "engine": "Installed Edge; normal browser security; fresh headless context"
+}

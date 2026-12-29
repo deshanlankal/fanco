@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>PUCSL API — Swagger</title><link rel="stylesheet" href="vendor/swagger-ui.css"><style>body{margin:0}.notice{padding:14px 24px;background:#fff4ce;font:15px/1.5 system-ui}.ready{background:#e3f5e8}code{font-size:14px}</style></head>
+<body><div id="notice" class="notice">Checking the local Swagger helper…</div><div id="swagger-ui"></div><script src="vendor/swagger-ui-bundle.js"></script><script>
+(async function(){
+ const spec=__SPEC__;
+ let ready=false;
+ if(location.protocol==='http:' && location.hostname==='127.0.0.1'){
+  try{const r=await fetch('/__swagger_proxy_status');ready=r.ok && (await r.json()).ready===true;}catch(e){}
+ }
+ const notice=document.getElementById('notice');
+ if(ready){
+  spec.servers=[{url:location.origin,description:'Local helper → public PUCSL endpoints'}];
+  notice.classList.add('ready');
+  notice.textContent='Try it out is ready. Requests go through this local helper to the public PUCSL website. Keep the Python terminal open.';
+ }else{
+  notice.innerHTML='<strong>To enable Try it out:</strong> run <code>python api_docs/serve_swagger.py</code> from the project folder, or double-click <code>start_swagger.bat</code>. Open the HTTP address printed in that terminal. A plain static server or opening this file directly supports reading only.';
+ }
+ window.ui=SwaggerUIBundle({spec:spec,dom_id:'#swagger-ui',deepLinking:true,validatorUrl:null,persistAuthorization:false,withCredentials:false,docExpansion:'list',supportedSubmitMethods:ready?['get']:[]});
+})();
+</script></body></html>

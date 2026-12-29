@@ -1,0 +1,200 @@
+{
+  "data": [
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 1,
+      "dispatchValueInMW": 891
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 3,
+      "dispatchValueInMW": 4612
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 4,
+      "dispatchValueInMW": 4831
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 5,
+      "dispatchValueInMW": 7855
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 6,
+      "dispatchValueInMW": 4992
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 7,
+      "dispatchValueInMW": 6970
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 8,
+      "dispatchValueInMW": 3012
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 9,
+      "dispatchValueInMW": 11367
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 10,
+      "dispatchValueInMW": 19525
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 11,
+      "dispatchValueInMW": 11145
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 12,
+      "dispatchValueInMW": 4643
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 13,
+      "dispatchValueInMW": 3066
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 14,
+      "dispatchValueInMW": 1535
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 15,
+      "dispatchValueInMW": 7200
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 17,
+      "dispatchValueInMW": 5330
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 18,
+      "dispatchValueInMW": 7491
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 26,
+      "dispatchValueInMW": 1555
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 28,
+      "dispatchValueInMW": 488
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 29,
+      "dispatchValueInMW": 1071
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 31,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 32,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 33,
+      "dispatchValueInMW": 20433
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 34,
+      "dispatchValueInMW": 20140
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 37,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 40,
+      "dispatchValueInMW": 1986
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 42,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 50,
+      "dispatchValueInMW": 1365
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 51,
+      "dispatchValueInMW": 1596
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 53,
+      "dispatchValueInMW": 17209
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 56,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 57,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 58,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 59,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 60,
+      "dispatchValueInMW": 0
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 68,
+      "dispatchValueInMW": 14582
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 85,
+      "dispatchValueInMW": 11876
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 86,
+      "dispatchValueInMW": 594
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 106,
+      "dispatchValueInMW": 1937
+    },
+    {
+      "reportTimestamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 107,
+      "dispatchValueInMW": -563
+    }
+  ],
+  "message": "OK"
+}

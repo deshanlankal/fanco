@@ -1,0 +1,3299 @@
+openapi: 3.1.0
+info:
+  title: PUCSL Public Dashboard API (Unofficial)
+  version: 1.0.0
+  description: 'Unofficial, observation-based documentation for the public PUCSL dashboard.
+    Not published or endorsed by PUCSL. Only observed GET routes are included; discovery
+    does not establish that these are every upstream route.
+
+
+    All documented operations were requested without authentication, cookies or API
+    keys. No credentials are required for the tested requests; this is an observation,
+    not a permanent access policy.
+
+
+    Use the tested query examples. Parameter required=true means the documented client
+    contract requires it; server-side validation/defaults were not assumed. Only successful,
+    tested aggregation values are enumerated per endpoint. Unknown query parameters,
+    limits and retention policies are not documented as guarantees.
+
+
+    Responses can contain JSON despite Content-Type: text/html. Clients should parse
+    the JSON payload and check the HTTP status. Null is missing/unknown, never assumed
+    zero. Preserve original field names and timestamps. UTC Z timestamps convert to
+    Sri Lanka local time by adding 05:30. For a local day use 18:30Z on the previous
+    UTC date through 18:29:59.999Z on the requested UTC date.
+
+
+    MW is power, MWh/GWh are energy. The observed generation routes provide plant
+    observations, not independently reported total actual demand or peak demand. Forecast
+    demand is a forecast, not a measured load. Estimated generation and BESS can be
+    present. Do not claim real-time updates from 15-minute resolution alone.
+
+
+    The server did not send Access-Control-Allow-Origin on tested localhost-origin
+    requests. Direct browser requests are blocked by upstream CORS. Run the bundled
+    serve_swagger.py helper and open its HTTP address to use Try it out. The local
+    UI sends requests through that helper; these exported specs retain the original
+    upstream server URL.
+
+
+    Schemas describe discovery samples, not an official guaranteed contract. Required
+    response fields were present in every sampled object. Additional fields are permitted.
+    Fields observed only as null and arrays observed only empty remain explicitly
+    unverified. The separate live test report states exact coverage and upstream failures.
+    A seven-day actual-dispatch request returned HTTP 500 during discovery; request
+    one local day at a time if a large request fails. No hard date-window limit has
+    been established.'
+servers:
+- url: https://gendata.pucsl.gov.lk
+  description: Existing upstream website; not a local API
+security: []
+tags:
+- name: Generation
+- name: Metadata
+- name: Reservoirs
+- name: Tariffs
+- name: Forecasts
+- name: Emissions
+- name: Grid
+paths:
+  /api/actual-system-dispatch:
+    get:
+      operationId: get_api_actual_system_dispatch
+      summary: Actual plant dispatch
+      tags:
+      - Generation
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window. All six aggregation
+        tokens were accepted in live tests. The statistical meaning of non-15min aggregation
+        has not been independently verified; use 15min for raw dispatch analysis.
+        A null dispatch value denotes a missing source measurement. Omitting dateAggregation
+        returned HTTP 500 in one run and HTTP 200 in another; always supply it explicitly.
+        Historical input probe outcomes are preserved in input_probe_history.json.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-13T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-14T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - 15min
+          - 1min
+          - 30min
+          - day
+          - month
+          - year
+        example: 15min
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiActualSystemDispatchResponse'
+              example:
+                data:
+                - reportTimestamp: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 1
+                  dispatchValueInMW: 0
+                - reportTimestamp: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 3
+                  dispatchValueInMW: 53
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiActualSystemDispatchResponse'
+              example:
+                data:
+                - reportTimestamp: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 1
+                  dispatchValueInMW: 0
+                - reportTimestamp: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 3
+                  dispatchValueInMW: 53
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+        '500':
+          description: Observed for a seven-day dispatch query; body was plain Internal
+            Server Error. The server has not published an error contract.
+          content:
+            text/plain:
+              schema:
+                type: string
+              example: Internal Server Error
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  status:
+                    type: number
+                required:
+                - message
+                - status
+                additionalProperties: true
+              examples:
+                observed1:
+                  value: &id009
+                    status: 500
+                    message: Internal Server Error
+        '400':
+          description: Observed upstream invalid-input response; not a promised universal
+            error contract.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  status:
+                    type: number
+                required:
+                - message
+                - status
+                additionalProperties: true
+              examples:
+                observed1:
+                  value: &id002
+                    status: 400
+                    message: '"from" and "to" must both be valid ISO dates'
+                observed2:
+                  value: &id003
+                    status: 400
+                    message: '"from" and "to" must both be valid ISO dates'
+                observed3:
+                  value: &id004
+                    status: 400
+                    message: '"dateAggregation" must be one of: day, month, year,
+                      15min, 30min, 1min'
+                observed4:
+                  value: &id005
+                    status: 400
+                    message: '"from" and "to" must both be valid ISO dates'
+                observed5:
+                  value: &id006
+                    status: 400
+                    message: '"from" must not be after "to"'
+                observed6:
+                  value: &id007
+                    status: 400
+                    message: '"from" and "to" must both be valid ISO dates'
+                observed7:
+                  value: &id008
+                    status: 400
+                    message: '"from" and "to" must both be valid ISO dates'
+                observed8:
+                  value: &id010
+                    status: 400
+                    message: '"dateAggregation" must be one of: day, month, year,
+                      15min, 30min, 1min'
+                observed9:
+                  value: &id011
+                    status: 400
+                    message: '"from" and "to" must both be valid ISO dates'
+                observed10:
+                  value: &id012
+                    status: 400
+                    message: '"from" must not be after "to"'
+      x-tested-queries:
+      - params: &id001
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: 15min
+        status: 200
+        row_count: 3744
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2026-11-08T18:30:00.000Z'
+          to: '2026-11-15T18:29:59.999Z'
+          dateAggregation: 15min
+        status: 500
+        row_count: 1
+        content_type: ''
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: 1min
+        status: 200
+        row_count: 56160
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: 30min
+        status: 200
+        row_count: 1872
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: day
+        status: 200
+        row_count: 39
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: month
+        status: 200
+        row_count: 39
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: year
+        status: 200
+        row_count: 39
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2026-11-14T18:30:00.000Z'
+          to: '2026-11-15T18:29:59.999Z'
+          dateAggregation: 15min
+        status: 200
+        row_count: 3744
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id001
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+      x-observed-input-probes:
+      - params:
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: 15min
+        http_status: 400
+        body: *id002
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          dateAggregation: 15min
+        http_status: 400
+        body: *id003
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+        http_status: 200
+        body:
+          status: 500
+          message: Internal Server Error
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: invalid
+        http_status: 400
+        body: *id004
+      - params:
+          from: not-a-date
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: 15min
+        http_status: 400
+        body: *id005
+      - params:
+          from: '2026-11-14T18:29:59.999Z'
+          to: '2026-11-13T18:30:00.000Z'
+          dateAggregation: 15min
+        http_status: 400
+        body: *id006
+      - params:
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: 15min
+        http_status: 400
+        body: *id007
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          dateAggregation: 15min
+        http_status: 400
+        body: *id008
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+        http_status: 500
+        body: *id009
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: invalid
+        http_status: 400
+        body: *id010
+      - params:
+          from: not-a-date
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: 15min
+        http_status: 400
+        body: *id011
+      - params:
+          from: '2026-11-14T18:29:59.999Z'
+          to: '2026-11-13T18:30:00.000Z'
+          dateAggregation: 15min
+        http_status: 400
+        body: *id012
+  /api/daily-generation-statistics:
+    get:
+      operationId: get_api_daily_generation_statistics
+      summary: Daily plant generation
+      tags:
+      - Generation
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-13T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-14T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - day
+        example: day
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiDailyGenerationStatisticsResponse'
+              example:
+                data:
+                - reportDate: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 1
+                  dailyTotalEnergyInMwh: 213
+                  availableCapacityInMwh: 48
+                - reportDate: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 3
+                  dailyTotalEnergyInMwh: 1149
+                  availableCapacityInMwh: 52.2
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiDailyGenerationStatisticsResponse'
+              example:
+                data:
+                - reportDate: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 1
+                  dailyTotalEnergyInMwh: 213
+                  availableCapacityInMwh: 48
+                - reportDate: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 3
+                  dailyTotalEnergyInMwh: 1149
+                  availableCapacityInMwh: 52.2
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id013
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: day
+        status: 200
+        row_count: 41
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id013
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/day-ahead-dispatch:
+    get:
+      operationId: get_api_day_ahead_dispatch
+      summary: Scheduled plant dispatch
+      tags:
+      - Generation
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-13T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-14T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - 15min
+          - day
+        example: 15min
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiDayAheadDispatchResponse'
+              example:
+                data:
+                - reportTimeStamp: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 1
+                  powerInMw: 0
+                  dailyTotalEnergyInMwh: null
+                - reportTimeStamp: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 3
+                  powerInMw: 52
+                  dailyTotalEnergyInMwh: null
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiDayAheadDispatchResponse'
+              example:
+                data:
+                - reportTimeStamp: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 1
+                  powerInMw: 0
+                  dailyTotalEnergyInMwh: null
+                - reportTimeStamp: '2026-11-13T18:30:00.000Z'
+                  powerPlantId: 3
+                  powerInMw: 52
+                  dailyTotalEnergyInMwh: null
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id014
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: 15min
+        status: 200
+        row_count: 3840
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: day
+        status: 200
+        row_count: 40
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id014
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/monthly-review-report/generation-data:
+    get:
+      operationId: get_api_monthly_review_report_generation_data
+      summary: Monthly review generation
+      tags:
+      - Generation
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2022-12-31T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2023-12-31T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - month
+          - year
+        example: year
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiMonthlyReviewReportGenerationDataResponse'
+              example:
+                data:
+                - reportDate: '2022-12-31T18:30:00.000Z'
+                  powerPlantId: 1
+                  powerComplexId: null
+                  netGenerationInGwh: 205.69099999999997
+                - reportDate: '2022-12-31T18:30:00.000Z'
+                  powerPlantId: 3
+                  powerComplexId: null
+                  netGenerationInGwh: 273.902
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiMonthlyReviewReportGenerationDataResponse'
+              example:
+                data:
+                - reportDate: '2022-12-31T18:30:00.000Z'
+                  powerPlantId: 1
+                  powerComplexId: null
+                  netGenerationInGwh: 205.69099999999997
+                - reportDate: '2022-12-31T18:30:00.000Z'
+                  powerPlantId: 3
+                  powerComplexId: null
+                  netGenerationInGwh: 273.902
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params:
+          from: '2026-09-30T18:30:00.000Z'
+          to: '2026-10-31T18:29:59.999Z'
+          dateAggregation: month
+        status: 200
+        row_count: 0
+        content_type: application/json; charset=utf-8
+      - params: &id015
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-12-31T18:29:59.999Z'
+          dateAggregation: year
+        status: 200
+        row_count: 48
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-01-31T18:29:59.999Z'
+          dateAggregation: month
+        status: 200
+        row_count: 43
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id015
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/metadata/power-plants:
+    get:
+      operationId: get_api_metadata_power_plants
+      summary: Power plants and fuel categories
+      tags:
+      - Metadata
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters: []
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiMetadataPowerPlantsResponse'
+              example:
+                data:
+                - id: 1
+                  name: Sapu. Station - A
+                  slug: sapu-station-a
+                  tags:
+                  - sapu. station - a
+                  - sapugaskanda station a
+                  powerPlantComplexSlug: sapugaskanda
+                  technology: IC Engines
+                  fuelUsed: Furnance Oil
+                  rateEfficiency: ''
+                  capacityData: 64
+                  showCapacity: true
+                  showDaily: true
+                  image: ''
+                  locationX: 6.956923693
+                  locationY: 79.95017857
+                  plantType: sapugaskanda
+                  color: '#ffbb00'
+                  powerPlantComplex:
+                    id: 5
+                    name: Sapugaskanda
+                    slug: sapugaskanda
+                    tags:
+                    - Sapugaskanda
+                    energyTypeSlug: oil
+                    energyType:
+                      id: 7
+                      parent_id: 2
+                      name: Oil (CEB)
+                      slug: oil
+                      color: '#ff4500'
+                      tags:
+                      - CEB Thermal- Oil
+                      sort_order: 10
+                      created_at: '2023-10-05T10:51:25.000Z'
+                      updated_at: '2024-01-24T15:44:55.000Z'
+                      is_renewable: null
+                      isRenewable: false
+                      sortOrder: 10
+                      energyTypeCategory:
+                        id: 2
+                        name: Fossil Fuels
+                        slug: Fossil Fuels
+                        tags:
+                        - Fossil Fuels
+                - id: 3
+                  name: Old Laxapana
+                  slug: old-laxapana
+                  tags:
+                  - old laxapana
+                  - old laxapana ps
+                  powerPlantComplexSlug: laxapana-complex
+                  technology: ''
+                  fuelUsed: ''
+                  rateEfficiency: ''
+                  capacityData: 53.8
+                  showCapacity: true
+                  showDaily: true
+                  image: ''
+                  locationX: 6.918662605
+                  locationY: 80.49156806
+                  plantType: laxapana-complex
+                  color: '#4852db'
+                  powerPlantComplex:
+                    id: 1
+                    name: Laxapana Complex
+                    slug: laxapana-complex
+                    tags:
+                    - Laxapana Complex
+                    - K-M Complex
+                    energyTypeSlug: major-hydro
+                    energyType:
+                      id: 15
+                      parent_id: 1
+                      name: Major Hydro
+                      slug: major-hydro
+                      color: '#000080'
+                      tags:
+                      - CEB HYDRO
+                      sort_order: 8
+                      created_at: '2023-11-02T11:09:18.000Z'
+                      updated_at: '2024-01-24T15:44:25.000Z'
+                      is_renewable: '1'
+                      isRenewable: true
+                      sortOrder: 8
+                      energyTypeCategory:
+                        id: 1
+                        name: Renewable
+                        slug: Renewable
+                        tags:
+                        - Renewable
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiMetadataPowerPlantsResponse'
+              example:
+                data:
+                - id: 1
+                  name: Sapu. Station - A
+                  slug: sapu-station-a
+                  tags:
+                  - sapu. station - a
+                  - sapugaskanda station a
+                  powerPlantComplexSlug: sapugaskanda
+                  technology: IC Engines
+                  fuelUsed: Furnance Oil
+                  rateEfficiency: ''
+                  capacityData: 64
+                  showCapacity: true
+                  showDaily: true
+                  image: ''
+                  locationX: 6.956923693
+                  locationY: 79.95017857
+                  plantType: sapugaskanda
+                  color: '#ffbb00'
+                  powerPlantComplex:
+                    id: 5
+                    name: Sapugaskanda
+                    slug: sapugaskanda
+                    tags:
+                    - Sapugaskanda
+                    energyTypeSlug: oil
+                    energyType:
+                      id: 7
+                      parent_id: 2
+                      name: Oil (CEB)
+                      slug: oil
+                      color: '#ff4500'
+                      tags:
+                      - CEB Thermal- Oil
+                      sort_order: 10
+                      created_at: '2023-10-05T10:51:25.000Z'
+                      updated_at: '2024-01-24T15:44:55.000Z'
+                      is_renewable: null
+                      isRenewable: false
+                      sortOrder: 10
+                      energyTypeCategory:
+                        id: 2
+                        name: Fossil Fuels
+                        slug: Fossil Fuels
+                        tags:
+                        - Fossil Fuels
+                - id: 3
+                  name: Old Laxapana
+                  slug: old-laxapana
+                  tags:
+                  - old laxapana
+                  - old laxapana ps
+                  powerPlantComplexSlug: laxapana-complex
+                  technology: ''
+                  fuelUsed: ''
+                  rateEfficiency: ''
+                  capacityData: 53.8
+                  showCapacity: true
+                  showDaily: true
+                  image: ''
+                  locationX: 6.918662605
+                  locationY: 80.49156806
+                  plantType: laxapana-complex
+                  color: '#4852db'
+                  powerPlantComplex:
+                    id: 1
+                    name: Laxapana Complex
+                    slug: laxapana-complex
+                    tags:
+                    - Laxapana Complex
+                    - K-M Complex
+                    energyTypeSlug: major-hydro
+                    energyType:
+                      id: 15
+                      parent_id: 1
+                      name: Major Hydro
+                      slug: major-hydro
+                      color: '#000080'
+                      tags:
+                      - CEB HYDRO
+                      sort_order: 8
+                      created_at: '2023-11-02T11:09:18.000Z'
+                      updated_at: '2024-01-24T15:44:25.000Z'
+                      is_renewable: '1'
+                      isRenewable: true
+                      sortOrder: 8
+                      energyTypeCategory:
+                        id: 1
+                        name: Renewable
+                        slug: Renewable
+                        tags:
+                        - Renewable
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id016 {}
+        status: 200
+        row_count: 83
+        content_type: text/html; charset=utf-8
+      x-primary-test-query: *id016
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/metadata/power-plant-complexes:
+    get:
+      operationId: get_api_metadata_power_plant_complexes
+      summary: Plant complexes
+      tags:
+      - Metadata
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters: []
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiMetadataPowerPlantComplexesResponse'
+              example:
+                data:
+                - id: 1
+                  name: Laxapana Complex
+                  slug: laxapana-complex
+                  tags:
+                  - Laxapana Complex
+                  - K-M Complex
+                  energyTypeSlug: major-hydro
+                  energyType:
+                    id: 15
+                    parent_id: 1
+                    name: Major Hydro
+                    slug: major-hydro
+                    color: '#000080'
+                    tags:
+                    - CEB HYDRO
+                    sort_order: 8
+                    created_at: '2023-11-02T11:09:18.000Z'
+                    updated_at: '2024-01-24T15:44:25.000Z'
+                    is_renewable: '1'
+                    isRenewable: true
+                    sortOrder: 8
+                    energyTypeCategory:
+                      id: 1
+                      name: Renewable
+                      slug: Renewable
+                      tags:
+                      - Renewable
+                - id: 2
+                  name: Samanala Complex
+                  slug: samanala-complex
+                  tags:
+                  - Samanala Complex
+                  - Samanala Hydro
+                  energyTypeSlug: major-hydro
+                  energyType:
+                    id: 15
+                    parent_id: 1
+                    name: Major Hydro
+                    slug: major-hydro
+                    color: '#000080'
+                    tags:
+                    - CEB HYDRO
+                    sort_order: 8
+                    created_at: '2023-11-02T11:09:18.000Z'
+                    updated_at: '2024-01-24T15:44:25.000Z'
+                    is_renewable: '1'
+                    isRenewable: true
+                    sortOrder: 8
+                    energyTypeCategory:
+                      id: 1
+                      name: Renewable
+                      slug: Renewable
+                      tags:
+                      - Renewable
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiMetadataPowerPlantComplexesResponse'
+              example:
+                data:
+                - id: 1
+                  name: Laxapana Complex
+                  slug: laxapana-complex
+                  tags:
+                  - Laxapana Complex
+                  - K-M Complex
+                  energyTypeSlug: major-hydro
+                  energyType:
+                    id: 15
+                    parent_id: 1
+                    name: Major Hydro
+                    slug: major-hydro
+                    color: '#000080'
+                    tags:
+                    - CEB HYDRO
+                    sort_order: 8
+                    created_at: '2023-11-02T11:09:18.000Z'
+                    updated_at: '2024-01-24T15:44:25.000Z'
+                    is_renewable: '1'
+                    isRenewable: true
+                    sortOrder: 8
+                    energyTypeCategory:
+                      id: 1
+                      name: Renewable
+                      slug: Renewable
+                      tags:
+                      - Renewable
+                - id: 2
+                  name: Samanala Complex
+                  slug: samanala-complex
+                  tags:
+                  - Samanala Complex
+                  - Samanala Hydro
+                  energyTypeSlug: major-hydro
+                  energyType:
+                    id: 15
+                    parent_id: 1
+                    name: Major Hydro
+                    slug: major-hydro
+                    color: '#000080'
+                    tags:
+                    - CEB HYDRO
+                    sort_order: 8
+                    created_at: '2023-11-02T11:09:18.000Z'
+                    updated_at: '2024-01-24T15:44:25.000Z'
+                    is_renewable: '1'
+                    isRenewable: true
+                    sortOrder: 8
+                    energyTypeCategory:
+                      id: 1
+                      name: Renewable
+                      slug: Renewable
+                      tags:
+                      - Renewable
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id017 {}
+        status: 200
+        row_count: 33
+        content_type: text/html; charset=utf-8
+      x-primary-test-query: *id017
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/metadata/latest-year:
+    get:
+      operationId: get_api_metadata_latest_year
+      summary: Latest available review year
+      tags:
+      - Metadata
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters: []
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiMetadataLatestYearResponse'
+              example:
+                data: 2023
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiMetadataLatestYearResponse'
+              example:
+                data: 2023
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id018 {}
+        status: 200
+        row_count: 1
+        content_type: text/html; charset=utf-8
+      x-primary-test-query: *id018
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/metadata/plant-capacities:
+    get:
+      operationId: get_api_metadata_plant_capacities
+      summary: Plant capacities
+      tags:
+      - Metadata
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-09-30T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-10-31T18:29:59.999Z'
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiMetadataPlantCapacitiesResponse'
+              example:
+                data:
+                - id: 1
+                  capacity: 64
+                - id: 3
+                  capacity: 53.8
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiMetadataPlantCapacitiesResponse'
+              example:
+                data:
+                - id: 1
+                  capacity: 64
+                - id: 3
+                  capacity: 53.8
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id019
+          from: '2026-09-30T18:30:00.000Z'
+          to: '2026-10-31T18:29:59.999Z'
+        status: 200
+        row_count: 74
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id019
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/reservoir/storage-rainfall:
+    get:
+      operationId: get_api_reservoir_storage_rainfall
+      summary: Reservoir storage and rainfall
+      tags:
+      - Reservoirs
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-13T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-14T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - day
+        example: day
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiReservoirStorageRainfallResponse'
+              example:
+                data:
+                - reportDate: '2026-11-13T00:00:00.000Z'
+                  reservoirName: Major Reservoirs
+                  molBelowSpillInM: null
+                  storageInGwh: null
+                  rainfallInMm: null
+                  timestamp: ''
+                - reportDate: '2026-11-13T00:00:00.000Z'
+                  reservoirName: Castlereigh
+                  molBelowSpillInM: 19
+                  storageInGwh: 94.5
+                  rainfallInMm: 1.8
+                  timestamp: ''
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiReservoirStorageRainfallResponse'
+              example:
+                data:
+                - reportDate: '2026-11-13T00:00:00.000Z'
+                  reservoirName: Major Reservoirs
+                  molBelowSpillInM: null
+                  storageInGwh: null
+                  rainfallInMm: null
+                  timestamp: ''
+                - reportDate: '2026-11-13T00:00:00.000Z'
+                  reservoirName: Castlereigh
+                  molBelowSpillInM: 19
+                  storageInGwh: 94.5
+                  rainfallInMm: 1.8
+                  timestamp: ''
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id020
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: day
+        status: 200
+        row_count: 7
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id020
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/reservoir/inflow:
+    get:
+      operationId: get_api_reservoir_inflow
+      summary: Reservoir releases and energy
+      tags:
+      - Reservoirs
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2022-12-31T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2023-12-31T18:29:59.999Z'
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiReservoirInflowResponse'
+              example:
+                data:
+                - reportDate: '2023-01-01T00:00:00.000Z'
+                  reservoirName: Castlereigh
+                  releaseInMCm: 0
+                  energyLostByReleaseInGWh: 0
+                  energyGainedByReleaseInGWh: 0
+                - reportDate: '2023-01-01T00:00:00.000Z'
+                  reservoirName: Maussakele
+                  releaseInMCm: 0
+                  energyLostByReleaseInGWh: 0
+                  energyGainedByReleaseInGWh: 0
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiReservoirInflowResponse'
+              example:
+                data:
+                - reportDate: '2023-01-01T00:00:00.000Z'
+                  reservoirName: Castlereigh
+                  releaseInMCm: 0
+                  energyLostByReleaseInGWh: 0
+                  energyGainedByReleaseInGWh: 0
+                - reportDate: '2023-01-01T00:00:00.000Z'
+                  reservoirName: Maussakele
+                  releaseInMCm: 0
+                  energyLostByReleaseInGWh: 0
+                  energyGainedByReleaseInGWh: 0
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params:
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+        status: 200
+        row_count: 0
+        content_type: application/json; charset=utf-8
+      - params: &id021
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 360
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id021
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/daily-inflow:
+    get:
+      operationId: get_api_daily_inflow
+      summary: Daily system inflow
+      tags:
+      - Reservoirs
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-13T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-14T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - day
+        example: day
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiDailyInflowResponse'
+              example:
+                data:
+                - netSystemDailyInflowGWh: 23.88
+                  timestamp: '2026-11-13T18:30:00.000Z'
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiDailyInflowResponse'
+              example:
+                data:
+                - netSystemDailyInflowGWh: 23.88
+                  timestamp: '2026-11-13T18:30:00.000Z'
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id022
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+          dateAggregation: day
+        status: 200
+        row_count: 1
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id022
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/system-unserved-energy:
+    get:
+      operationId: get_api_system_unserved_energy
+      summary: System unserved energy
+      tags:
+      - Generation
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-13T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-11-14T18:29:59.999Z'
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiSystemUnservedEnergyResponse'
+              example:
+                data:
+                - reportMonth: '2026-11-01T00:00:00.000Z'
+                  totalFailureMWh: null
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiSystemUnservedEnergyResponse'
+              example:
+                data:
+                - reportMonth: '2026-11-01T00:00:00.000Z'
+                  totalFailureMWh: null
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id023
+          from: '2026-11-13T18:30:00.000Z'
+          to: '2026-11-14T18:29:59.999Z'
+        status: 200
+        row_count: 1
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id023
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/emission-monitoring-by-plant:
+    get:
+      operationId: get_api_emission_monitoring_by_plant
+      summary: Plant emission monitoring
+      tags:
+      - Emissions
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2022-12-31T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2023-12-31T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - month
+        example: month
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiEmissionMonitoringByPlantResponse'
+              example:
+                data:
+                - powerPlantId: 32
+                  reportDate: '2023-01-01T00:00:00.000Z'
+                  reportingFrom: '2023-01-01T00:00:00.000Z'
+                  reportingTo: '2023-01-02T00:00:00.000Z'
+                  noxInMgNm3: null
+                  so2InMgNm3: null
+                  coInMgNm3: null
+                  waterVapourInPercent: null
+                  co2InPercent: null
+                  oxygenInPercent: null
+                  temperatureInCDegree: null
+                  pressureInkPa: null
+                - powerPlantId: 33
+                  reportDate: '2023-01-01T00:00:00.000Z'
+                  reportingFrom: '2023-01-01T00:00:00.000Z'
+                  reportingTo: '2023-01-02T00:00:00.000Z'
+                  noxInMgNm3: null
+                  so2InMgNm3: null
+                  coInMgNm3: null
+                  waterVapourInPercent: null
+                  co2InPercent: null
+                  oxygenInPercent: null
+                  temperatureInCDegree: null
+                  pressureInkPa: null
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiEmissionMonitoringByPlantResponse'
+              example:
+                data:
+                - powerPlantId: 32
+                  reportDate: '2023-01-01T00:00:00.000Z'
+                  reportingFrom: '2023-01-01T00:00:00.000Z'
+                  reportingTo: '2023-01-02T00:00:00.000Z'
+                  noxInMgNm3: null
+                  so2InMgNm3: null
+                  coInMgNm3: null
+                  waterVapourInPercent: null
+                  co2InPercent: null
+                  oxygenInPercent: null
+                  temperatureInCDegree: null
+                  pressureInkPa: null
+                - powerPlantId: 33
+                  reportDate: '2023-01-01T00:00:00.000Z'
+                  reportingFrom: '2023-01-01T00:00:00.000Z'
+                  reportingTo: '2023-01-02T00:00:00.000Z'
+                  noxInMgNm3: null
+                  so2InMgNm3: null
+                  coInMgNm3: null
+                  waterVapourInPercent: null
+                  co2InPercent: null
+                  oxygenInPercent: null
+                  temperatureInCDegree: null
+                  pressureInkPa: null
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params:
+          from: '2026-09-30T18:30:00.000Z'
+          to: '2026-10-31T18:29:59.999Z'
+          dateAggregation: month
+        status: 200
+        row_count: 0
+        content_type: application/json; charset=utf-8
+      - params: &id024
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-12-31T18:29:59.999Z'
+          dateAggregation: month
+        status: 200
+        row_count: 36
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id024
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/bulk-supply-tariff/capacity:
+    get:
+      operationId: get_api_bulk_supply_tariff_capacity
+      summary: Capacity cost
+      tags:
+      - Tariffs
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-09-30T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-10-31T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - month
+        example: month
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiBulkSupplyTariffCapacityResponse'
+              example:
+                data:
+                - reportDate: '2026-09-30T18:30:00.000Z'
+                  powerPlantId: 1
+                  powerPlantComplexId: null
+                  capacityCostInMnSlr: 86.691669740203
+                - reportDate: '2026-09-30T18:30:00.000Z'
+                  powerPlantId: 3
+                  powerPlantComplexId: null
+                  capacityCostInMnSlr: 32.655996934156
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiBulkSupplyTariffCapacityResponse'
+              example:
+                data:
+                - reportDate: '2026-09-30T18:30:00.000Z'
+                  powerPlantId: 1
+                  powerPlantComplexId: null
+                  capacityCostInMnSlr: 86.691669740203
+                - reportDate: '2026-09-30T18:30:00.000Z'
+                  powerPlantId: 3
+                  powerPlantComplexId: null
+                  capacityCostInMnSlr: 32.655996934156
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id025
+          from: '2026-09-30T18:30:00.000Z'
+          to: '2026-10-31T18:29:59.999Z'
+          dateAggregation: month
+        status: 200
+        row_count: 58
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id025
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/bulk-supply-tariff/energy:
+    get:
+      operationId: get_api_bulk_supply_tariff_energy
+      summary: Energy cost
+      tags:
+      - Tariffs
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-09-30T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-10-31T18:29:59.999Z'
+      - in: query
+        name: dateAggregation
+        required: true
+        description: Only successfully tested values are listed. These are backend
+          tokens, not the dashboard labels 1D / 1M / 1Y.
+        schema:
+          type: string
+          enum:
+          - month
+        example: month
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiBulkSupplyTariffEnergyResponse'
+              example:
+                data:
+                - reportDate: '2026-09-30T18:30:00.000Z'
+                  powerPlantId: 1
+                  powerPlantComplexId: null
+                  energyCostInSlrPerKwh: 49.858627858628
+                - reportDate: '2026-09-30T18:30:00.000Z'
+                  powerPlantId: 17
+                  powerPlantComplexId: null
+                  energyCostInSlrPerKwh: 0
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiBulkSupplyTariffEnergyResponse'
+              example:
+                data:
+                - reportDate: '2026-09-30T18:30:00.000Z'
+                  powerPlantId: 1
+                  powerPlantComplexId: null
+                  energyCostInSlrPerKwh: 49.858627858628
+                - reportDate: '2026-09-30T18:30:00.000Z'
+                  powerPlantId: 17
+                  powerPlantComplexId: null
+                  energyCostInSlrPerKwh: 0
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id026
+          from: '2026-09-30T18:30:00.000Z'
+          to: '2026-10-31T18:29:59.999Z'
+          dateAggregation: month
+        status: 200
+        row_count: 40
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id026
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/station-data/locations:
+    get:
+      operationId: get_api_station_data_locations
+      summary: Grid station locations
+      tags:
+      - Grid
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters: []
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiStationDataLocationsResponse'
+              example:
+                data:
+                - capacityData: 0
+                  fuelUsed: null
+                  latitude: 8.296947682715675
+                  longitude: 80.4520394945522
+                  rateEfficiency: 0
+                  plantType: null
+                  isTJunction: false
+                  id: 2
+                  station: New Anuradhapura
+                  technology: null
+                  image: null
+                - capacityData: 0
+                  fuelUsed: null
+                  latitude: 6.282536906344036
+                  longitude: 80.07410608227242
+                  rateEfficiency: 0
+                  plantType: null
+                  isTJunction: false
+                  id: 3
+                  station: Ambalangoda
+                  technology: null
+                  image: null
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiStationDataLocationsResponse'
+              example:
+                data:
+                - capacityData: 0
+                  fuelUsed: null
+                  latitude: 8.296947682715675
+                  longitude: 80.4520394945522
+                  rateEfficiency: 0
+                  plantType: null
+                  isTJunction: false
+                  id: 2
+                  station: New Anuradhapura
+                  technology: null
+                  image: null
+                - capacityData: 0
+                  fuelUsed: null
+                  latitude: 6.282536906344036
+                  longitude: 80.07410608227242
+                  rateEfficiency: 0
+                  plantType: null
+                  isTJunction: false
+                  id: 3
+                  station: Ambalangoda
+                  technology: null
+                  image: null
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id027 {}
+        status: 200
+        row_count: 114
+        content_type: text/html; charset=utf-8
+      x-primary-test-query: *id027
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/station-data/lines:
+    get:
+      operationId: get_api_station_data_lines
+      summary: Grid line connections
+      tags:
+      - Grid
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters: []
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiStationDataLinesResponse'
+              example:
+                data:
+                - fromStation: 4
+                  lineType: 132
+                  toStation: 74
+                - fromStation: 86
+                  lineType: 132
+                  toStation: 2
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiStationDataLinesResponse'
+              example:
+                data:
+                - fromStation: 4
+                  lineType: 132
+                  toStation: 74
+                - fromStation: 86
+                  lineType: 132
+                  toStation: 2
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id028 {}
+        status: 200
+        row_count: 159
+        content_type: text/html; charset=utf-8
+      x-primary-test-query: *id028
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/monthly-rolling-12-months-forecast-by-zone:
+    get:
+      operationId: get_api_monthly_rolling_12_months_forecast_by_zone
+      summary: Zonal rolling forecast
+      tags:
+      - Forecasts
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2025-12-31T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-12-31T18:29:59.999Z'
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiMonthlyRolling12MonthsForecastByZoneResponse'
+              example:
+                data:
+                - forecastDate: '2025-12-31T18:30:00.000Z'
+                  totalForecastedDemandInGwh: null
+                - forecastDate: '2026-01-31T18:30:00.000Z'
+                  totalForecastedDemandInGwh: null
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiMonthlyRolling12MonthsForecastByZoneResponse'
+              example:
+                data:
+                - forecastDate: '2025-12-31T18:30:00.000Z'
+                  totalForecastedDemandInGwh: null
+                - forecastDate: '2026-01-31T18:30:00.000Z'
+                  totalForecastedDemandInGwh: null
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id029
+          from: '2025-12-31T18:30:00.000Z'
+          to: '2026-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 12
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 12
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id029
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/total-energy-dispatch-forecast/average:
+    get:
+      operationId: get_api_total_energy_dispatch_forecast_average
+      summary: Energy dispatch forecast (average)
+      tags:
+      - Forecasts
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2025-12-31T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-12-31T18:29:59.999Z'
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiTotalEnergyDispatchForecastAverageResponse'
+              example:
+                data:
+                  startingShortage:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                  inflow:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                  drawdown:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiTotalEnergyDispatchForecastAverageResponse'
+              example:
+                data:
+                  startingShortage:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                  inflow:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                  drawdown:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id030
+          from: '2025-12-31T18:30:00.000Z'
+          to: '2026-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 3
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 3
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id030
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/total-energy-dispatch-forecast/dry:
+    get:
+      operationId: get_api_total_energy_dispatch_forecast_dry
+      summary: Energy dispatch forecast (dry)
+      tags:
+      - Forecasts
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Nonempty data observed for at least one tested window.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2025-12-31T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-12-31T18:29:59.999Z'
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiTotalEnergyDispatchForecastDryResponse'
+              example:
+                data:
+                  startingShortage:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                  inflow:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                  drawdown:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiTotalEnergyDispatchForecastDryResponse'
+              example:
+                data:
+                  startingShortage:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                  inflow:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                  drawdown:
+                  - forecastDate: '2026-01-01T00:00:00.000Z'
+                    valueInGWh: null
+                  - forecastDate: '2026-02-01T00:00:00.000Z'
+                    valueInGWh: null
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id031
+          from: '2025-12-31T18:30:00.000Z'
+          to: '2026-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 3
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 3
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id031
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/fuel-consumption-monthly-rolling-12-months-forecast/average:
+    get:
+      operationId: get_api_fuel_consumption_monthly_rolling_12_months_forecast_average
+      summary: Fuel consumption forecast (average)
+      tags:
+      - Forecasts
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Only empty arrays observed for data; the item schema is unverified.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2025-12-31T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-12-31T18:29:59.999Z'
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiFuelConsumptionMonthlyRolling12MonthsForecastAverageResponse'
+              example:
+                data: []
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiFuelConsumptionMonthlyRolling12MonthsForecastAverageResponse'
+              example:
+                data: []
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id032
+          from: '2025-12-31T18:30:00.000Z'
+          to: '2026-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 0
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 0
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id032
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+  /api/fuel-consumption-monthly-rolling-12-months-forecast/dry:
+    get:
+      operationId: get_api_fuel_consumption_monthly_rolling_12_months_forecast_dry
+      summary: Fuel consumption forecast (dry)
+      tags:
+      - Forecasts
+      description: 'Observed public GET endpoint. Examples below come from live responses;
+        arrays are shortened for readability.
+
+
+        Only empty arrays observed for data; the item schema is unverified.'
+      parameters:
+      - in: query
+        name: from
+        required: true
+        description: Start of the requested range as ISO 8601 UTC. Use tested examples;
+          exact filtering semantics can vary by route.
+        schema:
+          type: string
+          format: date-time
+        example: '2025-12-31T18:30:00.000Z'
+      - in: query
+        name: to
+        required: true
+        description: End of the requested range as ISO 8601 UTC. Examples use the
+          final millisecond of the local period.
+        schema:
+          type: string
+          format: date-time
+        example: '2026-12-31T18:29:59.999Z'
+      responses:
+        '200':
+          description: Observed JSON response. The Content-Type can be application/json
+            or incorrectly text/html. Empty arrays/null measurements are valid observed
+            results.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiFuelConsumptionMonthlyRolling12MonthsForecastDryResponse'
+              example:
+                data: []
+                message: OK
+            text/html:
+              schema:
+                $ref: '#/components/schemas/ApiFuelConsumptionMonthlyRolling12MonthsForecastDryResponse'
+              example:
+                data: []
+                message: OK
+        default:
+          description: Undocumented upstream error or access change. No invented error
+            schema/status is promised.
+      x-tested-queries:
+      - params: &id033
+          from: '2025-12-31T18:30:00.000Z'
+          to: '2026-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 0
+        content_type: application/json; charset=utf-8
+      - params:
+          from: '2022-12-31T18:30:00.000Z'
+          to: '2023-12-31T18:29:59.999Z'
+        status: 200
+        row_count: 0
+        content_type: application/json; charset=utf-8
+      x-primary-test-query: *id033
+      x-discovery-source: User-supplied HAR and public dashboard JavaScript service
+        module.
+components:
+  schemas:
+    ApiActualSystemDispatchResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              dispatchValueInMW:
+                type:
+                - number
+                - 'null'
+                description: Reported plant power in MW. Negative values are allowed
+                  (for example, storage charging).
+              powerPlantId:
+                type: number
+                description: Join to metadata/power-plants using id; metadata IDs
+                  are not necessarily unique.
+              reportTimestamp:
+                type: string
+                format: date-time
+                description: UTC timestamp in observed actual-dispatch data.
+            required:
+            - dispatchValueInMW
+            - powerPlantId
+            - reportTimestamp
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiDailyGenerationStatisticsResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              availableCapacityInMwh:
+                type: number
+                description: Original upstream name preserved. Its capacity-unit semantics
+                  are ambiguous; do not silently relabel or convert.
+              dailyTotalEnergyInMwh:
+                type: number
+                description: Energy in MWh; null was observed in 15-minute scheduled
+                  responses.
+              powerPlantId:
+                type: number
+                description: Join to metadata/power-plants using id; metadata IDs
+                  are not necessarily unique.
+              reportDate:
+                type: string
+                format: date-time
+                description: Source reporting date encoded as a timestamp; reporting
+                  dates do not always lie inside the requested UTC interval.
+            required:
+            - availableCapacityInMwh
+            - dailyTotalEnergyInMwh
+            - powerPlantId
+            - reportDate
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiDayAheadDispatchResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              dailyTotalEnergyInMwh:
+                type:
+                - number
+                - 'null'
+                description: Energy in MWh; null was observed in 15-minute scheduled
+                  responses.
+              powerInMw:
+                type:
+                - number
+                - 'null'
+                description: Scheduled plant power in MW; null was observed for daily
+                  aggregation.
+              powerPlantId:
+                type: number
+                description: Join to metadata/power-plants using id; metadata IDs
+                  are not necessarily unique.
+              reportTimeStamp:
+                type: string
+                format: date-time
+                description: Source spelling/capitalization preserved. UTC timestamp
+                  in observed scheduled-dispatch data.
+            required:
+            - dailyTotalEnergyInMwh
+            - powerInMw
+            - powerPlantId
+            - reportTimeStamp
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiMonthlyReviewReportGenerationDataResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              netGenerationInGwh:
+                type:
+                - number
+                - 'null'
+                description: Reported net energy in GWh.
+              powerComplexId:
+                description: Join to metadata/power-plant-complexes using id. This
+                  spelling differs from powerPlantComplexId in tariff data. Only null
+                  observed; non-null type is unverified.
+                x-observed-null-only: true
+              powerPlantId:
+                type: number
+                description: Join to metadata/power-plants using id; metadata IDs
+                  are not necessarily unique.
+              reportDate:
+                type: string
+                format: date-time
+                description: Source reporting date encoded as a timestamp; reporting
+                  dates do not always lie inside the requested UTC interval.
+            required:
+            - netGenerationInGwh
+            - powerComplexId
+            - powerPlantId
+            - reportDate
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiMetadataPowerPlantsResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              capacityData:
+                type: number
+              color:
+                type: string
+              fuelUsed:
+                type:
+                - string
+                - 'null'
+              id:
+                type: number
+              image:
+                type:
+                - string
+                - 'null'
+              locationX:
+                type: number
+              locationY:
+                type: number
+              name:
+                type: string
+              plantType:
+                type: string
+              powerPlantComplex:
+                type: object
+                properties:
+                  energyType:
+                    type: object
+                    properties:
+                      color:
+                        type: string
+                      created_at:
+                        type: string
+                        format: date-time
+                      energyTypeCategory:
+                        type: object
+                        properties:
+                          id:
+                            type: number
+                          name:
+                            type: string
+                          slug:
+                            type: string
+                          tags:
+                            type: array
+                            items:
+                              type: string
+                        required:
+                        - id
+                        - name
+                        - slug
+                        - tags
+                        additionalProperties: true
+                      id:
+                        type: number
+                      isRenewable:
+                        type: boolean
+                      is_renewable:
+                        type:
+                        - string
+                        - 'null'
+                      name:
+                        type: string
+                      parent_id:
+                        type:
+                        - number
+                        - 'null'
+                      slug:
+                        type: string
+                      sortOrder:
+                        type: number
+                      sort_order:
+                        type: number
+                      tags:
+                        type: array
+                        items:
+                          type: string
+                      updated_at:
+                        type: string
+                        format: date-time
+                    required:
+                    - color
+                    - created_at
+                    - energyTypeCategory
+                    - id
+                    - isRenewable
+                    - is_renewable
+                    - name
+                    - parent_id
+                    - slug
+                    - sortOrder
+                    - sort_order
+                    - tags
+                    - updated_at
+                    additionalProperties: true
+                  energyTypeSlug:
+                    type: string
+                    description: Source fuel/category key. Categories may explicitly
+                      identify estimated solar or mini-hydro.
+                  id:
+                    type: number
+                  name:
+                    type: string
+                  slug:
+                    type: string
+                  tags:
+                    type: array
+                    items:
+                      type: string
+                required:
+                - energyType
+                - energyTypeSlug
+                - id
+                - name
+                - slug
+                - tags
+                additionalProperties: true
+              powerPlantComplexSlug:
+                type: string
+              rateEfficiency:
+                type:
+                - string
+                - 'null'
+              showCapacity:
+                type: boolean
+              showDaily:
+                type: boolean
+              slug:
+                type: string
+              tags:
+                type: array
+                items:
+                  type: string
+              technology:
+                type:
+                - string
+                - 'null'
+            required:
+            - capacityData
+            - color
+            - fuelUsed
+            - id
+            - image
+            - locationX
+            - locationY
+            - name
+            - plantType
+            - powerPlantComplex
+            - powerPlantComplexSlug
+            - rateEfficiency
+            - showCapacity
+            - showDaily
+            - slug
+            - tags
+            - technology
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiMetadataPowerPlantComplexesResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              energyType:
+                type: object
+                properties:
+                  color:
+                    type: string
+                  created_at:
+                    type: string
+                    format: date-time
+                  energyTypeCategory:
+                    type: object
+                    properties:
+                      id:
+                        type: number
+                      name:
+                        type: string
+                      slug:
+                        type: string
+                      tags:
+                        type: array
+                        items:
+                          type: string
+                    required:
+                    - id
+                    - name
+                    - slug
+                    - tags
+                    additionalProperties: true
+                  id:
+                    type: number
+                  isRenewable:
+                    type: boolean
+                  is_renewable:
+                    type:
+                    - string
+                    - 'null'
+                  name:
+                    type: string
+                  parent_id:
+                    type:
+                    - number
+                    - 'null'
+                  slug:
+                    type: string
+                  sortOrder:
+                    type: number
+                  sort_order:
+                    type: number
+                  tags:
+                    type: array
+                    items:
+                      type: string
+                  updated_at:
+                    type: string
+                    format: date-time
+                required:
+                - color
+                - created_at
+                - energyTypeCategory
+                - id
+                - isRenewable
+                - is_renewable
+                - name
+                - parent_id
+                - slug
+                - sortOrder
+                - sort_order
+                - tags
+                - updated_at
+                additionalProperties: true
+              energyTypeSlug:
+                type: string
+                description: Source fuel/category key. Categories may explicitly identify
+                  estimated solar or mini-hydro.
+              id:
+                type: number
+              name:
+                type: string
+              slug:
+                type: string
+              tags:
+                type: array
+                items:
+                  type: string
+            required:
+            - energyTypeSlug
+            - id
+            - name
+            - slug
+            - tags
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiMetadataLatestYearResponse:
+      type: object
+      properties:
+        data:
+          type: number
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiMetadataPlantCapacitiesResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              capacity:
+                type: number
+              id:
+                type: number
+            required:
+            - capacity
+            - id
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiReservoirStorageRainfallResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              molBelowSpillInM:
+                type:
+                - number
+                - 'null'
+              rainfallInMm:
+                type:
+                - number
+                - 'null'
+              reportDate:
+                type: string
+                format: date-time
+                description: Source reporting date encoded as a timestamp; reporting
+                  dates do not always lie inside the requested UTC interval.
+              reservoirName:
+                type: string
+              storageInGwh:
+                type:
+                - number
+                - 'null'
+              timestamp:
+                type: string
+                description: Source timestamp. Some reservoir responses contain an
+                  empty string.
+            required:
+            - molBelowSpillInM
+            - rainfallInMm
+            - reportDate
+            - reservoirName
+            - storageInGwh
+            - timestamp
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiReservoirInflowResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              energyGainedByReleaseInGWh:
+                type:
+                - number
+                - 'null'
+              energyLostByReleaseInGWh:
+                type:
+                - number
+                - 'null'
+              releaseInMCm:
+                type:
+                - number
+                - 'null'
+              reportDate:
+                type: string
+                format: date-time
+                description: Source reporting date encoded as a timestamp; reporting
+                  dates do not always lie inside the requested UTC interval.
+              reservoirName:
+                type: string
+            required:
+            - energyGainedByReleaseInGWh
+            - energyLostByReleaseInGWh
+            - releaseInMCm
+            - reportDate
+            - reservoirName
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiDailyInflowResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              netSystemDailyInflowGWh:
+                type: number
+              timestamp:
+                type: string
+                format: date-time
+                description: Source timestamp. Some reservoir responses contain an
+                  empty string.
+            required:
+            - netSystemDailyInflowGWh
+            - timestamp
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiSystemUnservedEnergyResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              reportMonth:
+                type: string
+                format: date-time
+              totalFailureMWh:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+            required:
+            - reportMonth
+            - totalFailureMWh
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiEmissionMonitoringByPlantResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              co2InPercent:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+              coInMgNm3:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+              noxInMgNm3:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+              oxygenInPercent:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+              powerPlantId:
+                type: number
+                description: Join to metadata/power-plants using id; metadata IDs
+                  are not necessarily unique.
+              pressureInkPa:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+              reportDate:
+                type: string
+                format: date-time
+                description: Source reporting date encoded as a timestamp; reporting
+                  dates do not always lie inside the requested UTC interval.
+              reportingFrom:
+                type: string
+                format: date-time
+              reportingTo:
+                type: string
+                format: date-time
+              so2InMgNm3:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+              temperatureInCDegree:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+              waterVapourInPercent:
+                description: ' Only null observed; non-null type is unverified.'
+                x-observed-null-only: true
+            required:
+            - co2InPercent
+            - coInMgNm3
+            - noxInMgNm3
+            - oxygenInPercent
+            - powerPlantId
+            - pressureInkPa
+            - reportDate
+            - reportingFrom
+            - reportingTo
+            - so2InMgNm3
+            - temperatureInCDegree
+            - waterVapourInPercent
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiBulkSupplyTariffCapacityResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              capacityCostInMnSlr:
+                type: number
+                description: Capacity cost in millions of Sri Lankan rupees, as indicated
+                  by the source field name.
+              powerPlantComplexId:
+                type:
+                - number
+                - 'null'
+              powerPlantId:
+                type:
+                - number
+                - 'null'
+                description: Join to metadata/power-plants using id; metadata IDs
+                  are not necessarily unique.
+              reportDate:
+                type: string
+                format: date-time
+                description: Source reporting date encoded as a timestamp; reporting
+                  dates do not always lie inside the requested UTC interval.
+            required:
+            - capacityCostInMnSlr
+            - powerPlantComplexId
+            - powerPlantId
+            - reportDate
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiBulkSupplyTariffEnergyResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              energyCostInSlrPerKwh:
+                type: number
+                description: Energy cost in Sri Lankan rupees per kWh, as indicated
+                  by the source field name.
+              powerPlantComplexId:
+                type:
+                - number
+                - 'null'
+              powerPlantId:
+                type:
+                - number
+                - 'null'
+                description: Join to metadata/power-plants using id; metadata IDs
+                  are not necessarily unique.
+              reportDate:
+                type: string
+                format: date-time
+                description: Source reporting date encoded as a timestamp; reporting
+                  dates do not always lie inside the requested UTC interval.
+            required:
+            - energyCostInSlrPerKwh
+            - powerPlantComplexId
+            - powerPlantId
+            - reportDate
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiStationDataLocationsResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              capacityData:
+                type: number
+              fuelUsed:
+                type:
+                - string
+                - 'null'
+              id:
+                type: number
+              image:
+                type:
+                - string
+                - 'null'
+              isTJunction:
+                type: boolean
+              latitude:
+                type: number
+              longitude:
+                type: number
+              plantType:
+                type:
+                - string
+                - 'null'
+              rateEfficiency:
+                type: number
+              station:
+                type: string
+              technology:
+                type:
+                - string
+                - 'null'
+            required:
+            - capacityData
+            - fuelUsed
+            - id
+            - image
+            - isTJunction
+            - latitude
+            - longitude
+            - plantType
+            - rateEfficiency
+            - station
+            - technology
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiStationDataLinesResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              fromStation:
+                type: number
+              lineType:
+                type: number
+              toStation:
+                type: number
+            required:
+            - fromStation
+            - lineType
+            - toStation
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiMonthlyRolling12MonthsForecastByZoneResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              forecastDate:
+                type: string
+                format: date-time
+              totalForecastedDemandInGwh:
+                description: Forecast energy in GWh, not actual power demand in MW.
+                  Only null observed; non-null type is unverified.
+                x-observed-null-only: true
+            required:
+            - forecastDate
+            - totalForecastedDemandInGwh
+            additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiTotalEnergyDispatchForecastAverageResponse:
+      type: object
+      properties:
+        data:
+          type: object
+          properties:
+            drawdown:
+              type: array
+              items:
+                type: object
+                properties:
+                  forecastDate:
+                    type: string
+                    format: date-time
+                  valueInGWh:
+                    type:
+                    - number
+                    - 'null'
+                required:
+                - forecastDate
+                - valueInGWh
+                additionalProperties: true
+            inflow:
+              type: array
+              items:
+                type: object
+                properties:
+                  forecastDate:
+                    type: string
+                    format: date-time
+                  valueInGWh:
+                    type:
+                    - number
+                    - 'null'
+                required:
+                - forecastDate
+                - valueInGWh
+                additionalProperties: true
+            startingShortage:
+              type: array
+              items:
+                type: object
+                properties:
+                  forecastDate:
+                    type: string
+                    format: date-time
+                  valueInGWh:
+                    type:
+                    - number
+                    - 'null'
+                required:
+                - forecastDate
+                - valueInGWh
+                additionalProperties: true
+          required:
+          - drawdown
+          - inflow
+          - startingShortage
+          additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiTotalEnergyDispatchForecastDryResponse:
+      type: object
+      properties:
+        data:
+          type: object
+          properties:
+            drawdown:
+              type: array
+              items:
+                type: object
+                properties:
+                  forecastDate:
+                    type: string
+                    format: date-time
+                  valueInGWh:
+                    type:
+                    - number
+                    - 'null'
+                required:
+                - forecastDate
+                - valueInGWh
+                additionalProperties: true
+            inflow:
+              type: array
+              items:
+                type: object
+                properties:
+                  forecastDate:
+                    type: string
+                    format: date-time
+                  valueInGWh:
+                    type:
+                    - number
+                    - 'null'
+                required:
+                - forecastDate
+                - valueInGWh
+                additionalProperties: true
+            startingShortage:
+              type: array
+              items:
+                type: object
+                properties:
+                  forecastDate:
+                    type: string
+                    format: date-time
+                  valueInGWh:
+                    type:
+                    - number
+                    - 'null'
+                required:
+                - forecastDate
+                - valueInGWh
+                additionalProperties: true
+          required:
+          - drawdown
+          - inflow
+          - startingShortage
+          additionalProperties: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiFuelConsumptionMonthlyRolling12MonthsForecastAverageResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            description: No elements observed; item structure is unverified.
+          x-empty-only-observed: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+    ApiFuelConsumptionMonthlyRolling12MonthsForecastDryResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            description: No elements observed; item structure is unverified.
+          x-empty-only-observed: true
+        message:
+          type: string
+      required:
+      - data
+      - message
+      additionalProperties: true
+externalDocs:
+  url: https://gendata.pucsl.gov.lk/generation-profile
+  description: Public dashboard used for discovery
+x-generated-at: '2026-11-20T08:03:27.349346+05:30'

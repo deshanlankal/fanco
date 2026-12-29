@@ -1,0 +1,293 @@
+{
+  "data": [
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 1,
+      "powerComplexId": null,
+      "netGenerationInGwh": 205.69099999999997
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 3,
+      "powerComplexId": null,
+      "netGenerationInGwh": 273.902
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 4,
+      "powerComplexId": null,
+      "netGenerationInGwh": 152.975
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 5,
+      "powerComplexId": null,
+      "netGenerationInGwh": 502.528
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 6,
+      "powerComplexId": null,
+      "netGenerationInGwh": 126.73400000000002
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 7,
+      "powerComplexId": null,
+      "netGenerationInGwh": 430.094
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 8,
+      "powerComplexId": null,
+      "netGenerationInGwh": 104.307
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 9,
+      "powerComplexId": null,
+      "netGenerationInGwh": 415.33599999999996
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 10,
+      "powerComplexId": null,
+      "netGenerationInGwh": 627.503
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 11,
+      "powerComplexId": null,
+      "netGenerationInGwh": 321.696
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 12,
+      "powerComplexId": null,
+      "netGenerationInGwh": 161.671
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 13,
+      "powerComplexId": null,
+      "netGenerationInGwh": 193.44
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 14,
+      "powerComplexId": null,
+      "netGenerationInGwh": 92.797
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 15,
+      "powerComplexId": null,
+      "netGenerationInGwh": 421.016
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 16,
+      "powerComplexId": null,
+      "netGenerationInGwh": 9.69
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 17,
+      "powerComplexId": null,
+      "netGenerationInGwh": 375.175
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 18,
+      "powerComplexId": null,
+      "netGenerationInGwh": 335.672
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 19,
+      "powerComplexId": null,
+      "netGenerationInGwh": 19.43
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 20,
+      "powerComplexId": null,
+      "netGenerationInGwh": 9.382
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 26,
+      "powerComplexId": null,
+      "netGenerationInGwh": 366.15200000000004
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 28,
+      "powerComplexId": null,
+      "netGenerationInGwh": 99.247
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 29,
+      "powerComplexId": null,
+      "netGenerationInGwh": 303.97299999999996
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 31,
+      "powerComplexId": null,
+      "netGenerationInGwh": 15.216
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 32,
+      "powerComplexId": null,
+      "netGenerationInGwh": 1593.414
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 33,
+      "powerComplexId": null,
+      "netGenerationInGwh": 1875.5260000000003
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 34,
+      "powerComplexId": null,
+      "netGenerationInGwh": 1177.122
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 35,
+      "powerComplexId": null,
+      "netGenerationInGwh": 17.601
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 36,
+      "powerComplexId": null,
+      "netGenerationInGwh": 0
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 37,
+      "powerComplexId": null,
+      "netGenerationInGwh": 13.325
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 39,
+      "powerComplexId": null,
+      "netGenerationInGwh": 0
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 40,
+      "powerComplexId": null,
+      "netGenerationInGwh": 1132.769
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 42,
+      "powerComplexId": null,
+      "netGenerationInGwh": 13.988
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 56,
+      "powerComplexId": null,
+      "netGenerationInGwh": 10.344000000000001
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 57,
+      "powerComplexId": null,
+      "netGenerationInGwh": 701.139
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 58,
+      "powerComplexId": null,
+      "netGenerationInGwh": 162.10999999999999
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 59,
+      "powerComplexId": null,
+      "netGenerationInGwh": 84.01899999999999
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 60,
+      "powerComplexId": null,
+      "netGenerationInGwh": 1.069
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 61,
+      "powerComplexId": null,
+      "netGenerationInGwh": 394.26399999999995
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 62,
+      "powerComplexId": null,
+      "netGenerationInGwh": 0.2
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 70,
+      "powerComplexId": null,
+      "netGenerationInGwh": 426.8055730000001
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 74,
+      "powerComplexId": null,
+      "netGenerationInGwh": 1390.4897939999998
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 75,
+      "powerComplexId": null,
+      "netGenerationInGwh": null
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 77,
+      "powerComplexId": null,
+      "netGenerationInGwh": 93.848003
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 78,
+      "powerComplexId": null,
+      "netGenerationInGwh": 72.8349
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 79,
+      "powerComplexId": null,
+      "netGenerationInGwh": 289.451017
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 80,
+      "powerComplexId": null,
+      "netGenerationInGwh": 268.872833
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 81,
+      "powerComplexId": null,
+      "netGenerationInGwh": 73.67981
+    },
+    {
+      "reportDate": "2022-12-31T18:30:00.000Z",
+      "powerPlantId": 93,
+      "powerComplexId": null,
+      "netGenerationInGwh": 227.43420600000002
+    }
+  ],
+  "message": "OK"
+}

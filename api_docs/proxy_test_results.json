@@ -1,0 +1,167 @@
+{
+  "tested_at": "2026-11-20T08:04:33.107316+05:30",
+  "results": [
+    {
+      "path": "/api/actual-system-dispatch",
+      "status": 200,
+      "seconds": 1.014,
+      "passed": true,
+      "row_count": 3744
+    },
+    {
+      "path": "/api/daily-generation-statistics",
+      "status": 200,
+      "seconds": 1.121,
+      "passed": true,
+      "row_count": 41
+    },
+    {
+      "path": "/api/day-ahead-dispatch",
+      "status": 200,
+      "seconds": 11.01,
+      "passed": true,
+      "row_count": 3840
+    },
+    {
+      "path": "/api/monthly-review-report/generation-data",
+      "status": 200,
+      "seconds": 1.433,
+      "passed": true,
+      "row_count": 48
+    },
+    {
+      "path": "/api/metadata/power-plants",
+      "status": 200,
+      "seconds": 0.769,
+      "passed": true,
+      "row_count": 83
+    },
+    {
+      "path": "/api/metadata/power-plant-complexes",
+      "status": 200,
+      "seconds": 0.806,
+      "passed": true,
+      "row_count": 33
+    },
+    {
+      "path": "/api/metadata/latest-year",
+      "status": 200,
+      "seconds": 0.71,
+      "passed": true,
+      "row_count": null
+    },
+    {
+      "path": "/api/metadata/plant-capacities",
+      "status": 200,
+      "seconds": 0.816,
+      "passed": true,
+      "row_count": 74
+    },
+    {
+      "path": "/api/reservoir/storage-rainfall",
+      "status": 200,
+      "seconds": 0.817,
+      "passed": true,
+      "row_count": 7
+    },
+    {
+      "path": "/api/reservoir/inflow",
+      "status": 200,
+      "seconds": 0.881,
+      "passed": true,
+      "row_count": 360
+    },
+    {
+      "path": "/api/daily-inflow",
+      "status": 200,
+      "seconds": 0.814,
+      "passed": true,
+      "row_count": 1
+    },
+    {
+      "path": "/api/system-unserved-energy",
+      "status": 200,
+      "seconds": 0.789,
+      "passed": true,
+      "row_count": 1
+    },
+    {
+      "path": "/api/emission-monitoring-by-plant",
+      "status": 200,
+      "seconds": 10.071,
+      "passed": true,
+      "row_count": 36
+    },
+    {
+      "path": "/api/bulk-supply-tariff/capacity",
+      "status": 200,
+      "seconds": 0.902,
+      "passed": true,
+      "row_count": 58
+    },
+    {
+      "path": "/api/bulk-supply-tariff/energy",
+      "status": 200,
+      "seconds": 0.961,
+      "passed": true,
+      "row_count": 40
+    },
+    {
+      "path": "/api/station-data/locations",
+      "status": 200,
+      "seconds": 0.801,
+      "passed": true,
+      "row_count": 114
+    },
+    {
+      "path": "/api/station-data/lines",
+      "status": 200,
+      "seconds": 0.79,
+      "passed": true,
+      "row_count": 159
+    },
+    {
+      "path": "/api/monthly-rolling-12-months-forecast-by-zone",
+      "status": 200,
+      "seconds": 0.799,
+      "passed": true,
+      "row_count": 12
+    },
+    {
+      "path": "/api/total-energy-dispatch-forecast/average",
+      "status": 200,
+      "seconds": 0.787,
+      "passed": true,
+      "row_count": null
+    },
+    {
+      "path": "/api/total-energy-dispatch-forecast/dry",
+      "status": 200,
+      "seconds": 0.791,
+      "passed": true,
+      "row_count": null
+    },
+    {
+      "path": "/api/fuel-consumption-monthly-rolling-12-months-forecast/average",
+      "status": 200,
+      "seconds": 0.799,
+      "passed": true,
+      "row_count": 0
+    },
+    {
+      "path": "/api/fuel-consumption-monthly-rolling-12-months-forecast/dry",
+      "status": 200,
+      "seconds": 0.804,
+      "passed": true,
+      "row_count": 0
+    }
+  ],
+  "boundary_checks": {
+    "unknown_route_rejected": true,
+    "cross_origin_rejected": true,
+    "writes_rejected": true,
+    "foreign_host_rejected": true,
+    "helper_status": true,
+    "upstream_error_preserved": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "records": 43537,
+  "record_types": {
+    "report_dispatch": 42432,
+    "portal_dispatch": 672,
+    "daily_report": 433
+  },
+  "measurement_nonmissing": {
+    "total_generation_mw": 42913,
+    "coal_mw": 42913,
+    "hydro_mw": 42913,
+    "thermal_mw": 42913,
+    "wind_mw": 42913,
+    "solar_mw": 42913,
+    "total_demand_mw": 0,
+    "total_generation_mwh": 433,
+    "generation_excluding_estimates_mwh": 433,
+    "hydro_mwh": 425,
+    "coal_mwh": 422,
+    "thermal_mwh": 329,
+    "wind_mwh": 425,
+    "solar_mwh": 425,
+    "peak_demand_mw": 433
+  },
+  "source_files": 469,
+  "source_bytes": 365621610,
+  "source_formats": {
+    "pdf": 446,
+    "xlsx": 15,
+    "json": 8
+  },
+  "future_timestamp_flags": 4,
+  "collected_at": [
+    "2026-11-16T22:46:26.508186+05:30"
+  ],
+  "date_ranges": {
+    "daily_report": {
+      "first": "2024-01-01",
+      "last": "2025-03-18"
+    },
+    "portal_dispatch": {
+      "first": "2026-11-10",
+      "last": "2026-11-16"
+    },
+    "report_dispatch": {
+      "first": "2024-01-01",
+      "last": "2025-03-18"
+    }
+  },
+  "api_visualizations": 39,
+  "api_endpoints": 22,
+  "core_visualizations": 7
+}

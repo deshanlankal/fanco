@@ -1,0 +1,2525 @@
+{
+  "data": [
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 29.49,
+      "energyLostByReleaseInGWh": 9.05,
+      "energyGainedByReleaseInGWh": 20.02
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.26,
+      "energyLostByReleaseInGWh": 0.28,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 39.34,
+      "energyLostByReleaseInGWh": 4.82,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 1.47,
+      "energyLostByReleaseInGWh": 1.74,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 5.74,
+      "energyLostByReleaseInGWh": 4.42,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 1.36,
+      "energyLostByReleaseInGWh": 1.04,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": 34.29,
+      "energyLostByReleaseInGWh": 15.38,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-01-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 0.42,
+      "energyLostByReleaseInGWh": 0.26,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 10.07,
+      "energyLostByReleaseInGWh": 3.09,
+      "energyGainedByReleaseInGWh": 3.09
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.04,
+      "energyLostByReleaseInGWh": 0.25,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 61.98,
+      "energyLostByReleaseInGWh": 7.6,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 1.32,
+      "energyLostByReleaseInGWh": 1.56,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 16.64,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 5.01,
+      "energyLostByReleaseInGWh": 3.85,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 1.2,
+      "energyLostByReleaseInGWh": 0.92,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": 48.39,
+      "energyLostByReleaseInGWh": 21.77,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-02-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 5.97,
+      "energyLostByReleaseInGWh": 1.83,
+      "energyGainedByReleaseInGWh": 1.83
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.26,
+      "energyLostByReleaseInGWh": 0.25,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 46.62,
+      "energyLostByReleaseInGWh": 5.72,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 1.47,
+      "energyLostByReleaseInGWh": 1.74,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 5.31,
+      "energyLostByReleaseInGWh": 4.08,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 0.01,
+      "energyLostByReleaseInGWh": 0.01,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-03-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 11.54,
+      "energyLostByReleaseInGWh": 3.54,
+      "energyGainedByReleaseInGWh": 3.54
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.19,
+      "energyLostByReleaseInGWh": 0.27,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 26.62,
+      "energyLostByReleaseInGWh": 3.33,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 1.42,
+      "energyLostByReleaseInGWh": 1.67,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 5.52,
+      "energyLostByReleaseInGWh": 3.7,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 0.59,
+      "energyLostByReleaseInGWh": 0.46,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": 1.35,
+      "energyLostByReleaseInGWh": 0.62,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-04-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0.13,
+      "energyLostByReleaseInGWh": 0.17,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 10.9,
+      "energyLostByReleaseInGWh": 3.34,
+      "energyGainedByReleaseInGWh": 3.34
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.26,
+      "energyLostByReleaseInGWh": 0.28,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 52.37,
+      "energyLostByReleaseInGWh": 6.42,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 1.47,
+      "energyLostByReleaseInGWh": 1.72,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 5.97,
+      "energyLostByReleaseInGWh": 4.59,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 2.18,
+      "energyLostByReleaseInGWh": 1.68,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": 10.54,
+      "energyLostByReleaseInGWh": 4.76,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": 0.13,
+      "energyLostByReleaseInGWh": 0.17,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": 67,
+      "energyLostByReleaseInGWh": 11.76,
+      "energyGainedByReleaseInGWh": 3.34
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": 18.69,
+      "energyLostByReleaseInGWh": 11.03,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-05-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 0.01,
+      "energyLostByReleaseInGWh": 0.01,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 5.82,
+      "energyLostByReleaseInGWh": 1.78,
+      "energyGainedByReleaseInGWh": 1.78
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.19,
+      "energyLostByReleaseInGWh": 0.27,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 69.91,
+      "energyLostByReleaseInGWh": 8.62,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 1.47,
+      "energyLostByReleaseInGWh": 1.62,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 5.51,
+      "energyLostByReleaseInGWh": 4.24,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 2.18,
+      "energyLostByReleaseInGWh": 1.67,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": 25.58,
+      "energyLostByReleaseInGWh": 11.46,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-06-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 1.58,
+      "energyLostByReleaseInGWh": 1.69,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 2.74,
+      "energyLostByReleaseInGWh": 1.7,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 64.29,
+      "energyLostByReleaseInGWh": 19.2,
+      "energyGainedByReleaseInGWh": 19.2
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.51,
+      "energyLostByReleaseInGWh": 0.27,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 76.41,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 5.13,
+      "energyLostByReleaseInGWh": 6.05,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 5.43,
+      "energyLostByReleaseInGWh": 3.98,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 2.63,
+      "energyLostByReleaseInGWh": 1.93,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": 5.74,
+      "energyLostByReleaseInGWh": 2.57,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-07-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 3.22,
+      "energyLostByReleaseInGWh": 0.99,
+      "energyGainedByReleaseInGWh": 0.99
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 0.11,
+      "energyLostByReleaseInGWh": 0.01,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 76.36,
+      "energyLostByReleaseInGWh": 9.27,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 1.47,
+      "energyLostByReleaseInGWh": 1.7,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 4.84,
+      "energyLostByReleaseInGWh": 3.73,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 0.74,
+      "energyLostByReleaseInGWh": 0.57,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": 1.35,
+      "energyLostByReleaseInGWh": 0.61,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-08-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 0.24,
+      "energyLostByReleaseInGWh": 0.15,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 55.36,
+      "energyLostByReleaseInGWh": 16.98,
+      "energyGainedByReleaseInGWh": 16.98
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 0.06,
+      "energyLostByReleaseInGWh": 0.22,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 59.07,
+      "energyLostByReleaseInGWh": 7.24,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 4.75,
+      "energyLostByReleaseInGWh": 3.65,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": 1.42,
+      "energyLostByReleaseInGWh": 1.68,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": 48.03,
+      "energyLostByReleaseInGWh": 21.49,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": 1.35,
+      "energyLostByReleaseInGWh": 0.6,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-09-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 7.67,
+      "energyLostByReleaseInGWh": 9.92,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 3.66,
+      "energyLostByReleaseInGWh": 3.92,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 5.35,
+      "energyLostByReleaseInGWh": 3.32,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 349.92,
+      "energyLostByReleaseInGWh": 107.33,
+      "energyGainedByReleaseInGWh": 107.33
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.63,
+      "energyLostByReleaseInGWh": 0.32,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 20.13,
+      "energyLostByReleaseInGWh": 2.47,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 3.58,
+      "energyLostByReleaseInGWh": 4.2,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 5.71,
+      "energyLostByReleaseInGWh": 4.39,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": 1.35,
+      "energyLostByReleaseInGWh": 0.6,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": 1.47,
+      "energyLostByReleaseInGWh": 1.72,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-10-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": 41.63,
+      "energyLostByReleaseInGWh": 18.65,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 0.18,
+      "energyLostByReleaseInGWh": 0.09,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 15.82,
+      "energyLostByReleaseInGWh": 20.46,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 44.97,
+      "energyLostByReleaseInGWh": 48.1,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 13.02,
+      "energyLostByReleaseInGWh": 8.07,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 439.38,
+      "energyLostByReleaseInGWh": 134.46,
+      "energyGainedByReleaseInGWh": 134.46
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 2.8,
+      "energyLostByReleaseInGWh": 0.34,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 32.84,
+      "energyLostByReleaseInGWh": 4.03,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 26.43,
+      "energyLostByReleaseInGWh": 31.07,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 1.42,
+      "energyLostByReleaseInGWh": 1.67,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 4.99,
+      "energyLostByReleaseInGWh": 2.66,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 67.13,
+      "energyLostByReleaseInGWh": 27.61,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 585.92,
+      "energyLostByReleaseInGWh": 202.67,
+      "energyGainedByReleaseInGWh": 134.46
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": 6.58,
+      "energyLostByReleaseInGWh": 5.06,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": 1.73,
+      "energyLostByReleaseInGWh": 1.33,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": 38.07,
+      "energyLostByReleaseInGWh": 16.96,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-11-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": 13.02,
+      "energyLostByReleaseInGWh": 10.02,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Castlereigh",
+      "releaseInMCm": 34.04,
+      "energyLostByReleaseInGWh": 17.16,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Maussakele",
+      "releaseInMCm": 33.8,
+      "energyLostByReleaseInGWh": 15.05,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Canyon",
+      "releaseInMCm": 35.92,
+      "energyLostByReleaseInGWh": 46.47,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Norton",
+      "releaseInMCm": 27.6,
+      "energyLostByReleaseInGWh": 29.51,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Laxapana",
+      "releaseInMCm": 71.44,
+      "energyLostByReleaseInGWh": 44.29,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Polgolla",
+      "releaseInMCm": 132.26,
+      "energyLostByReleaseInGWh": 24.35,
+      "energyGainedByReleaseInGWh": 24.35
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Ukuwela Irrigation Release",
+      "releaseInMCm": 0,
+      "energyLostByReleaseInGWh": 0,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Bowetenna spill",
+      "releaseInMCm": 37.4,
+      "energyLostByReleaseInGWh": 4.58,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Bowtenna bottom outlet release",
+      "releaseInMCm": 24.22,
+      "energyLostByReleaseInGWh": 2.97,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Kalawewa (Bowtenna 'H'area release)",
+      "releaseInMCm": 13.46,
+      "energyLostByReleaseInGWh": 1.65,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale",
+      "releaseInMCm": 11.96,
+      "energyLostByReleaseInGWh": 14.05,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Kotmale",
+      "releaseInMCm": 19.73,
+      "energyLostByReleaseInGWh": 10.54,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Victoria",
+      "releaseInMCm": 170.94,
+      "energyLostByReleaseInGWh": 70.9,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Randenigala",
+      "releaseInMCm": 212.67,
+      "energyLostByReleaseInGWh": 39.06,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Rantambe",
+      "releaseInMCm": 376.05,
+      "energyLostByReleaseInGWh": 31.06,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Samanalawewa Leakage",
+      "releaseInMCm": 7.1,
+      "energyLostByReleaseInGWh": 5.46,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill Release",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill & releases",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Laxapana Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Mahaweli Complex",
+      "releaseInMCm": 1000.14,
+      "energyLostByReleaseInGWh": 200.88,
+      "energyGainedByReleaseInGWh": 24.35
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Samanala Complex",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environment release (St. Clair)",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "S'wewa bottom outlet (Irrigation release)",
+      "releaseInMCm": 5.42,
+      "energyLostByReleaseInGWh": 4.17,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "S'wewa Spill",
+      "releaseInMCm": 1.66,
+      "energyLostByReleaseInGWh": 1.27,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Kukule Spill",
+      "releaseInMCm": null,
+      "energyLostByReleaseInGWh": null,
+      "energyGainedByReleaseInGWh": null
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Kukule environment releases",
+      "releaseInMCm": 1.35,
+      "energyLostByReleaseInGWh": 0.6,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Upper Kotmale Environmet release (St. Clair)",
+      "releaseInMCm": 1.47,
+      "energyLostByReleaseInGWh": 1.72,
+      "energyGainedByReleaseInGWh": 0
+    },
+    {
+      "reportDate": "2023-12-01T00:00:00.000Z",
+      "reservoirName": "Kukule spill",
+      "releaseInMCm": 33.19,
+      "energyLostByReleaseInGWh": 14.82,
+      "energyGainedByReleaseInGWh": 0
+    }
+  ],
+  "message": "OK"
+}

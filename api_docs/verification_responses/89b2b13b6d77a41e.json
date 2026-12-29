@@ -1,0 +1,353 @@
+{
+  "data": [
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 1,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 86.691669740203
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 3,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 32.655996934156
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 4,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 32.101375765094
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 5,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 60.69887905977
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 6,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 36.932906074713
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 7,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 43.677448528193
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 8,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 172.0267055568
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 9,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 72.802037498839
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 10,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 154.20727233569
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 11,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 61.046793511191
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 12,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 25.019177668521
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 13,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 42.179722075145
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 14,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 32.603033125719
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 15,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 99.745673048396
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 16,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 10.932083170826
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 17,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 146.7744641443
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 18,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 49.282660317639
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 19,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 19.791204237472
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 20,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 18.739485743254
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 26,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 84.258886547358
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 28,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 44.770880153809
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 29,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 48.136900260792
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 31,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 15.256741193154
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 32,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 399.70784717664
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 33,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 399.70784717664
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 34,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 399.70784717664
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 35,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 36,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 37,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 38,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 39,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 40,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 1489.3572674603
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 42,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 50,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 51,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 53,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 56,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 22.885110888182
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 57,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 94.484001514434
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 58,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 45.242210487594
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 59,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 43.098554142379
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 60,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 23.985282131362
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 61,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 70,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 71,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 551.94068652884
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 74,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 75,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 77,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 78,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 79,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 80,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 81,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 85,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 233.44754841292
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 86,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 1359.4276478935
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": 106,
+      "powerPlantComplexId": null,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": null,
+      "powerPlantComplexId": 18,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": null,
+      "powerPlantComplexId": 30,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": null,
+      "powerPlantComplexId": 36,
+      "capacityCostInMnSlr": 0
+    },
+    {
+      "reportDate": "2026-09-30T18:30:00.000Z",
+      "powerPlantId": null,
+      "powerPlantComplexId": 39,
+      "capacityCostInMnSlr": 0
+    }
+  ],
+  "message": "OK"
+}

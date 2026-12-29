@@ -1,0 +1,245 @@
+{
+  "data": [
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 1,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 177.9420825
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 3,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1042.749995
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 4,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1200
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 5,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1882.80867
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 6,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1200
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 7,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1568.242605
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 8,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 323.3091
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 9,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 4737
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 10,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 4101.71037
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 11,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1187.859755
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 12,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 937.5
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 13,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 318
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 14,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 376.5
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 15,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1350
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 17,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1200
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 18,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 1872
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 26,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 384.75
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 28,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 107.7397425
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 29,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 217.855075
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 31,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 32,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 33,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 4939.26375
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 34,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 4904.286625
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 37,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 38,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 40,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 646.5882349999999
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 41,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 42,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 51,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 446.75
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 53,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 3517.7999999999997
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 56,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 57,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 58,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 59,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 60,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 0
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 85,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 2879.9496
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 86,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 235.266975
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 105,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 5915.5937061
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 106,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": 459
+    },
+    {
+      "reportTimeStamp": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 107,
+      "powerInMw": null,
+      "dailyTotalEnergyInMwh": -45
+    }
+  ],
+  "message": "OK"
+}

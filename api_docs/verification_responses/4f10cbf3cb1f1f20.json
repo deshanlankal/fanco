@@ -1,0 +1,251 @@
+{
+  "data": [
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 1,
+      "dailyTotalEnergyInMwh": 213,
+      "availableCapacityInMwh": 48
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 3,
+      "dailyTotalEnergyInMwh": 1149,
+      "availableCapacityInMwh": 52.2
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 4,
+      "dailyTotalEnergyInMwh": 1209,
+      "availableCapacityInMwh": 60
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 5,
+      "dailyTotalEnergyInMwh": 1973,
+      "availableCapacityInMwh": 100
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 6,
+      "dailyTotalEnergyInMwh": 1246,
+      "availableCapacityInMwh": 50
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 7,
+      "dailyTotalEnergyInMwh": 1740,
+      "availableCapacityInMwh": 75
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 8,
+      "dailyTotalEnergyInMwh": 758,
+      "availableCapacityInMwh": 35
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 9,
+      "dailyTotalEnergyInMwh": 2800,
+      "availableCapacityInMwh": 201
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 10,
+      "dailyTotalEnergyInMwh": 4880,
+      "availableCapacityInMwh": 240
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 11,
+      "dailyTotalEnergyInMwh": 2802,
+      "availableCapacityInMwh": 120
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 12,
+      "dailyTotalEnergyInMwh": 1157,
+      "availableCapacityInMwh": 50
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 13,
+      "dailyTotalEnergyInMwh": 766,
+      "availableCapacityInMwh": 40
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 14,
+      "dailyTotalEnergyInMwh": 400,
+      "availableCapacityInMwh": 40
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 15,
+      "dailyTotalEnergyInMwh": 1786,
+      "availableCapacityInMwh": 75
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 16,
+      "dailyTotalEnergyInMwh": 72,
+      "availableCapacityInMwh": 3
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 17,
+      "dailyTotalEnergyInMwh": 1335,
+      "availableCapacityInMwh": 120
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 18,
+      "dailyTotalEnergyInMwh": 1878,
+      "availableCapacityInMwh": 75
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 19,
+      "dailyTotalEnergyInMwh": 0,
+      "availableCapacityInMwh": 7
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 20,
+      "dailyTotalEnergyInMwh": 43,
+      "availableCapacityInMwh": 3.1
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 26,
+      "dailyTotalEnergyInMwh": 365,
+      "availableCapacityInMwh": 63
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 28,
+      "dailyTotalEnergyInMwh": 122,
+      "availableCapacityInMwh": 24
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 29,
+      "dailyTotalEnergyInMwh": 272,
+      "availableCapacityInMwh": 50
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 31,
+      "dailyTotalEnergyInMwh": 0,
+      "availableCapacityInMwh": 13.6
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 32,
+      "dailyTotalEnergyInMwh": 0,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 33,
+      "dailyTotalEnergyInMwh": 5116,
+      "availableCapacityInMwh": 270
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 34,
+      "dailyTotalEnergyInMwh": 5051,
+      "availableCapacityInMwh": 270
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 40,
+      "dailyTotalEnergyInMwh": 468,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 50,
+      "dailyTotalEnergyInMwh": 406,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 51,
+      "dailyTotalEnergyInMwh": 399,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 53,
+      "dailyTotalEnergyInMwh": 4286,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 54,
+      "dailyTotalEnergyInMwh": 2322,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 56,
+      "dailyTotalEnergyInMwh": 0,
+      "availableCapacityInMwh": 14.7
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 57,
+      "dailyTotalEnergyInMwh": 0,
+      "availableCapacityInMwh": 150
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 58,
+      "dailyTotalEnergyInMwh": 0,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 59,
+      "dailyTotalEnergyInMwh": 0,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 68,
+      "dailyTotalEnergyInMwh": 3915,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 71,
+      "dailyTotalEnergyInMwh": 329,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 85,
+      "dailyTotalEnergyInMwh": 2954,
+      "availableCapacityInMwh": 120
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 86,
+      "dailyTotalEnergyInMwh": 142,
+      "availableCapacityInMwh": 312
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 106,
+      "dailyTotalEnergyInMwh": 235,
+      "availableCapacityInMwh": 0
+    },
+    {
+      "reportDate": "2026-11-13T18:30:00.000Z",
+      "powerPlantId": 107,
+      "dailyTotalEnergyInMwh": 0,
+      "availableCapacityInMwh": 100
+    }
+  ],
+  "message": "OK"
+}

@@ -1,0 +1,800 @@
+{
+  "data": [
+    {
+      "fromStation": 4,
+      "lineType": 132,
+      "toStation": 74
+    },
+    {
+      "fromStation": 86,
+      "lineType": 132,
+      "toStation": 2
+    },
+    {
+      "fromStation": 7,
+      "lineType": 132,
+      "toStation": 54
+    },
+    {
+      "fromStation": 7,
+      "lineType": 132,
+      "toStation": 89
+    },
+    {
+      "fromStation": 8,
+      "lineType": 132,
+      "toStation": 66
+    },
+    {
+      "fromStation": 8,
+      "lineType": 132,
+      "toStation": 77
+    },
+    {
+      "fromStation": 8,
+      "lineType": 132,
+      "toStation": 26
+    },
+    {
+      "fromStation": 8,
+      "lineType": 132,
+      "toStation": 29
+    },
+    {
+      "fromStation": 8,
+      "lineType": 132,
+      "toStation": 90
+    },
+    {
+      "fromStation": 9,
+      "lineType": 132,
+      "toStation": 49
+    },
+    {
+      "fromStation": 91,
+      "lineType": 132,
+      "toStation": 68
+    },
+    {
+      "fromStation": 13,
+      "lineType": 132,
+      "toStation": 98
+    },
+    {
+      "fromStation": 13,
+      "lineType": 132,
+      "toStation": 27
+    },
+    {
+      "fromStation": 14,
+      "lineType": 132,
+      "toStation": 42
+    },
+    {
+      "fromStation": 14,
+      "lineType": 132,
+      "toStation": 15
+    },
+    {
+      "fromStation": 17,
+      "lineType": 132,
+      "toStation": 42
+    },
+    {
+      "fromStation": 21,
+      "lineType": 132,
+      "toStation": 42
+    },
+    {
+      "fromStation": 116,
+      "lineType": 132,
+      "toStation": 24
+    },
+    {
+      "fromStation": 25,
+      "lineType": 132,
+      "toStation": 42
+    },
+    {
+      "fromStation": 25,
+      "lineType": 132,
+      "toStation": 18
+    },
+    {
+      "fromStation": 26,
+      "lineType": 132,
+      "toStation": 29
+    },
+    {
+      "fromStation": 28,
+      "lineType": 132,
+      "toStation": 9
+    },
+    {
+      "fromStation": 28,
+      "lineType": 132,
+      "toStation": 31
+    },
+    {
+      "fromStation": 28,
+      "lineType": 132,
+      "toStation": 49
+    },
+    {
+      "fromStation": 29,
+      "lineType": 132,
+      "toStation": 3
+    },
+    {
+      "fromStation": 30,
+      "lineType": 132,
+      "toStation": 56
+    },
+    {
+      "fromStation": 30,
+      "lineType": 132,
+      "toStation": 62
+    },
+    {
+      "fromStation": 30,
+      "lineType": 132,
+      "toStation": 73
+    },
+    {
+      "fromStation": 30,
+      "lineType": 132,
+      "toStation": 101
+    },
+    {
+      "fromStation": 101,
+      "lineType": 132,
+      "toStation": 73
+    },
+    {
+      "fromStation": 33,
+      "lineType": 132,
+      "toStation": 42
+    },
+    {
+      "fromStation": 33,
+      "lineType": 132,
+      "toStation": 5
+    },
+    {
+      "fromStation": 33,
+      "lineType": 132,
+      "toStation": 44
+    },
+    {
+      "fromStation": 33,
+      "lineType": 132,
+      "toStation": 110
+    },
+    {
+      "fromStation": 35,
+      "lineType": 132,
+      "toStation": 71
+    },
+    {
+      "fromStation": 36,
+      "lineType": 132,
+      "toStation": 60
+    },
+    {
+      "fromStation": 40,
+      "lineType": 132,
+      "toStation": 12
+    },
+    {
+      "fromStation": 41,
+      "lineType": 132,
+      "toStation": 46
+    },
+    {
+      "fromStation": 41,
+      "lineType": 132,
+      "toStation": 72
+    },
+    {
+      "fromStation": 42,
+      "lineType": 132,
+      "toStation": 6
+    },
+    {
+      "fromStation": 42,
+      "lineType": 132,
+      "toStation": 102
+    },
+    {
+      "fromStation": 42,
+      "lineType": 132,
+      "toStation": 68
+    },
+    {
+      "fromStation": 43,
+      "lineType": 132,
+      "toStation": 42
+    },
+    {
+      "fromStation": 44,
+      "lineType": 132,
+      "toStation": 5
+    },
+    {
+      "fromStation": 44,
+      "lineType": 132,
+      "toStation": 36
+    },
+    {
+      "fromStation": 47,
+      "lineType": 132,
+      "toStation": 4
+    },
+    {
+      "fromStation": 47,
+      "lineType": 132,
+      "toStation": 74
+    },
+    {
+      "fromStation": 52,
+      "lineType": 132,
+      "toStation": 91
+    },
+    {
+      "fromStation": 49,
+      "lineType": 132,
+      "toStation": 29
+    },
+    {
+      "fromStation": 53,
+      "lineType": 132,
+      "toStation": 3
+    },
+    {
+      "fromStation": 53,
+      "lineType": 132,
+      "toStation": 32
+    },
+    {
+      "fromStation": 53,
+      "lineType": 132,
+      "toStation": 124
+    },
+    {
+      "fromStation": 55,
+      "lineType": 132,
+      "toStation": 41
+    },
+    {
+      "fromStation": 2,
+      "lineType": 132,
+      "toStation": 30
+    },
+    {
+      "fromStation": 2,
+      "lineType": 132,
+      "toStation": 63
+    },
+    {
+      "fromStation": 2,
+      "lineType": 132,
+      "toStation": 71
+    },
+    {
+      "fromStation": 2,
+      "lineType": 132,
+      "toStation": 35
+    },
+    {
+      "fromStation": 2,
+      "lineType": 132,
+      "toStation": 75
+    },
+    {
+      "fromStation": 106,
+      "lineType": 132,
+      "toStation": 8
+    },
+    {
+      "fromStation": 106,
+      "lineType": 132,
+      "toStation": 103
+    },
+    {
+      "fromStation": 104,
+      "lineType": 132,
+      "toStation": 11
+    },
+    {
+      "fromStation": 104,
+      "lineType": 132,
+      "toStation": 60
+    },
+    {
+      "fromStation": 88,
+      "lineType": 132,
+      "toStation": 106
+    },
+    {
+      "fromStation": 61,
+      "lineType": 132,
+      "toStation": 27
+    },
+    {
+      "fromStation": 61,
+      "lineType": 132,
+      "toStation": 32
+    },
+    {
+      "fromStation": 61,
+      "lineType": 132,
+      "toStation": 39
+    },
+    {
+      "fromStation": 39,
+      "lineType": 132,
+      "toStation": 32
+    },
+    {
+      "fromStation": 61,
+      "lineType": 132,
+      "toStation": 53
+    },
+    {
+      "fromStation": 61,
+      "lineType": 132,
+      "toStation": 59
+    },
+    {
+      "fromStation": 34,
+      "lineType": 132,
+      "toStation": 53
+    },
+    {
+      "fromStation": 61,
+      "lineType": 132,
+      "toStation": 65
+    },
+    {
+      "fromStation": 62,
+      "lineType": 132,
+      "toStation": 73
+    },
+    {
+      "fromStation": 62,
+      "lineType": 132,
+      "toStation": 101
+    },
+    {
+      "fromStation": 63,
+      "lineType": 132,
+      "toStation": 48
+    },
+    {
+      "fromStation": 63,
+      "lineType": 132,
+      "toStation": 104
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 43
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 109
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 70
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 41
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 55
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 106
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 88
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 52
+    },
+    {
+      "fromStation": 109,
+      "lineType": 132,
+      "toStation": 70
+    },
+    {
+      "fromStation": 64,
+      "lineType": 132,
+      "toStation": 58
+    },
+    {
+      "fromStation": 89,
+      "lineType": 132,
+      "toStation": 47
+    },
+    {
+      "fromStation": 66,
+      "lineType": 132,
+      "toStation": 77
+    },
+    {
+      "fromStation": 90,
+      "lineType": 132,
+      "toStation": 28
+    },
+    {
+      "fromStation": 110,
+      "lineType": 132,
+      "toStation": 10
+    },
+    {
+      "fromStation": 111,
+      "lineType": 132,
+      "toStation": 10
+    },
+    {
+      "fromStation": 70,
+      "lineType": 132,
+      "toStation": 37
+    },
+    {
+      "fromStation": 72,
+      "lineType": 132,
+      "toStation": 30
+    },
+    {
+      "fromStation": 72,
+      "lineType": 132,
+      "toStation": 56
+    },
+    {
+      "fromStation": 72,
+      "lineType": 132,
+      "toStation": 58
+    },
+    {
+      "fromStation": 72,
+      "lineType": 132,
+      "toStation": 64
+    },
+    {
+      "fromStation": 75,
+      "lineType": 132,
+      "toStation": 40
+    },
+    {
+      "fromStation": 10,
+      "lineType": 220,
+      "toStation": 113
+    },
+    {
+      "fromStation": 10,
+      "lineType": 220,
+      "toStation": 44
+    },
+    {
+      "fromStation": 10,
+      "lineType": 220,
+      "toStation": 117
+    },
+    {
+      "fromStation": 10,
+      "lineType": 220,
+      "toStation": 61
+    },
+    {
+      "fromStation": 117,
+      "lineType": 220,
+      "toStation": 116
+    },
+    {
+      "fromStation": 38,
+      "lineType": 220,
+      "toStation": 44
+    },
+    {
+      "fromStation": 38,
+      "lineType": 220,
+      "toStation": 116
+    },
+    {
+      "fromStation": 113,
+      "lineType": 220,
+      "toStation": 118
+    },
+    {
+      "fromStation": 113,
+      "lineType": 220,
+      "toStation": 101
+    },
+    {
+      "fromStation": 44,
+      "lineType": 220,
+      "toStation": 76
+    },
+    {
+      "fromStation": 2,
+      "lineType": 220,
+      "toStation": 120
+    },
+    {
+      "fromStation": 2,
+      "lineType": 220,
+      "toStation": 51
+    },
+    {
+      "fromStation": 2,
+      "lineType": 220,
+      "toStation": 101
+    },
+    {
+      "fromStation": 104,
+      "lineType": 220,
+      "toStation": 120
+    },
+    {
+      "fromStation": 122,
+      "lineType": 220,
+      "toStation": 89
+    },
+    {
+      "fromStation": 76,
+      "lineType": 220,
+      "toStation": 104
+    },
+    {
+      "fromStation": 109,
+      "lineType": 220,
+      "toStation": 127
+    },
+    {
+      "fromStation": 123,
+      "lineType": 220,
+      "toStation": 113
+    },
+    {
+      "fromStation": 123,
+      "lineType": 220,
+      "toStation": 122
+    },
+    {
+      "fromStation": 51,
+      "lineType": 220,
+      "toStation": 119
+    },
+    {
+      "fromStation": 113,
+      "lineType": 220,
+      "toStation": 10
+    },
+    {
+      "fromStation": 109,
+      "lineType": 220,
+      "toStation": 31
+    },
+    {
+      "fromStation": 104,
+      "lineType": 132,
+      "toStation": 105
+    },
+    {
+      "fromStation": 129,
+      "lineType": 220,
+      "toStation": 118
+    },
+    {
+      "fromStation": 123,
+      "lineType": 220,
+      "toStation": 129
+    },
+    {
+      "fromStation": 10,
+      "lineType": 220,
+      "toStation": 129
+    },
+    {
+      "fromStation": 129,
+      "lineType": 220,
+      "toStation": 101
+    },
+    {
+      "fromStation": 6,
+      "lineType": 132,
+      "toStation": 87
+    },
+    {
+      "fromStation": 33,
+      "lineType": 132,
+      "toStation": 130
+    },
+    {
+      "fromStation": 13,
+      "lineType": 132,
+      "toStation": 21
+    },
+    {
+      "fromStation": 15,
+      "lineType": 132,
+      "toStation": 102
+    },
+    {
+      "fromStation": 15,
+      "lineType": 132,
+      "toStation": 42
+    },
+    {
+      "fromStation": 17,
+      "lineType": 132,
+      "toStation": 24
+    },
+    {
+      "fromStation": 18,
+      "lineType": 132,
+      "toStation": 116
+    },
+    {
+      "fromStation": 18,
+      "lineType": 132,
+      "toStation": 102
+    },
+    {
+      "fromStation": 88,
+      "lineType": 132,
+      "toStation": 128
+    },
+    {
+      "fromStation": 72,
+      "lineType": 132,
+      "toStation": 112
+    },
+    {
+      "fromStation": 108,
+      "lineType": 132,
+      "toStation": 131
+    },
+    {
+      "fromStation": 131,
+      "lineType": 132,
+      "toStation": 70
+    },
+    {
+      "fromStation": 6,
+      "lineType": 132,
+      "toStation": 131
+    },
+    {
+      "fromStation": 61,
+      "lineType": 132,
+      "toStation": 132
+    },
+    {
+      "fromStation": 132,
+      "lineType": 132,
+      "toStation": 59
+    },
+    {
+      "fromStation": 132,
+      "lineType": 132,
+      "toStation": 34
+    },
+    {
+      "fromStation": 109,
+      "lineType": 132,
+      "toStation": 133
+    },
+    {
+      "fromStation": 133,
+      "lineType": 132,
+      "toStation": 70
+    },
+    {
+      "fromStation": 133,
+      "lineType": 132,
+      "toStation": 6
+    },
+    {
+      "fromStation": 39,
+      "lineType": 132,
+      "toStation": 132
+    },
+    {
+      "fromStation": 132,
+      "lineType": 132,
+      "toStation": 59
+    },
+    {
+      "fromStation": 132,
+      "lineType": 132,
+      "toStation": 32
+    },
+    {
+      "fromStation": 104,
+      "lineType": 132,
+      "toStation": 11
+    },
+    {
+      "fromStation": 11,
+      "lineType": 132,
+      "toStation": 36
+    },
+    {
+      "fromStation": 7,
+      "lineType": 132,
+      "toStation": 57
+    },
+    {
+      "fromStation": 57,
+      "lineType": 132,
+      "toStation": 88
+    },
+    {
+      "fromStation": 36,
+      "lineType": 132,
+      "toStation": 11
+    },
+    {
+      "fromStation": 11,
+      "lineType": 132,
+      "toStation": 60
+    },
+    {
+      "fromStation": 61,
+      "lineType": 132,
+      "toStation": 69
+    },
+    {
+      "fromStation": 7,
+      "lineType": 132,
+      "toStation": 135
+    },
+    {
+      "fromStation": 54,
+      "lineType": 132,
+      "toStation": 135
+    },
+    {
+      "fromStation": 117,
+      "lineType": 220,
+      "toStation": 136
+    },
+    {
+      "fromStation": 117,
+      "lineType": 220,
+      "toStation": 137
+    },
+    {
+      "fromStation": 69,
+      "lineType": 132,
+      "toStation": 42
+    },
+    {
+      "fromStation": 110,
+      "lineType": 132,
+      "toStation": 10
+    },
+    {
+      "fromStation": 117,
+      "lineType": 132,
+      "toStation": 115
+    }
+  ],
+  "message": "OK"
+}

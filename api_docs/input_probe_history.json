@@ -1,0 +1,150 @@
+{
+  "earlier_run": [
+    {
+      "params": {
+        "to": "2026-11-14T18:29:59.999Z",
+        "dateAggregation": "15min"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"from\" and \"to\" must both be valid ISO dates"
+      }
+    },
+    {
+      "params": {
+        "from": "2026-11-13T18:30:00.000Z",
+        "dateAggregation": "15min"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"from\" and \"to\" must both be valid ISO dates"
+      }
+    },
+    {
+      "params": {
+        "from": "2026-11-13T18:30:00.000Z",
+        "to": "2026-11-14T18:29:59.999Z"
+      },
+      "http_status": 500,
+      "body": {
+        "status": 500,
+        "message": "Internal Server Error"
+      }
+    },
+    {
+      "params": {
+        "from": "2026-11-13T18:30:00.000Z",
+        "to": "2026-11-14T18:29:59.999Z",
+        "dateAggregation": "invalid"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"dateAggregation\" must be one of: day, month, year, 15min, 30min, 1min"
+      }
+    },
+    {
+      "params": {
+        "from": "not-a-date",
+        "to": "2026-11-14T18:29:59.999Z",
+        "dateAggregation": "15min"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"from\" and \"to\" must both be valid ISO dates"
+      }
+    },
+    {
+      "params": {
+        "from": "2026-11-14T18:29:59.999Z",
+        "to": "2026-11-13T18:30:00.000Z",
+        "dateAggregation": "15min"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"from\" must not be after \"to\""
+      }
+    }
+  ],
+  "latest_run": [
+    {
+      "params": {
+        "to": "2026-11-14T18:29:59.999Z",
+        "dateAggregation": "15min"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"from\" and \"to\" must both be valid ISO dates"
+      },
+      "started_at": "2026-11-16T17:43:46.432787+00:00"
+    },
+    {
+      "params": {
+        "from": "2026-11-13T18:30:00.000Z",
+        "dateAggregation": "15min"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"from\" and \"to\" must both be valid ISO dates"
+      },
+      "started_at": "2026-11-16T17:43:46.461551+00:00"
+    },
+    {
+      "params": {
+        "from": "2026-11-13T18:30:00.000Z",
+        "to": "2026-11-14T18:29:59.999Z"
+      },
+      "http_status": 200,
+      "body": {
+        "status": 500,
+        "message": "Internal Server Error"
+      },
+      "started_at": "2026-11-16T17:43:48.069508+00:00"
+    },
+    {
+      "params": {
+        "from": "2026-11-13T18:30:00.000Z",
+        "to": "2026-11-14T18:29:59.999Z",
+        "dateAggregation": "invalid"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"dateAggregation\" must be one of: day, month, year, 15min, 30min, 1min"
+      },
+      "started_at": "2026-11-16T17:43:48.108085+00:00"
+    },
+    {
+      "params": {
+        "from": "not-a-date",
+        "to": "2026-11-14T18:29:59.999Z",
+        "dateAggregation": "15min"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"from\" and \"to\" must both be valid ISO dates"
+      },
+      "started_at": "2026-11-16T17:43:48.121048+00:00"
+    },
+    {
+      "params": {
+        "from": "2026-11-14T18:29:59.999Z",
+        "to": "2026-11-13T18:30:00.000Z",
+        "dateAggregation": "15min"
+      },
+      "http_status": 400,
+      "body": {
+        "status": 400,
+        "message": "\"from\" must not be after \"to\""
+      },
+      "started_at": "2026-11-16T17:43:48.148992+00:00"
+    }
+  ]
+}

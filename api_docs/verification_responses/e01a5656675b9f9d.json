@@ -1,0 +1,155 @@
+{
+  "data": {
+    "startingShortage": [
+      {
+        "forecastDate": "2023-01-01T00:00:00.000Z",
+        "valueInGWh": 626.9
+      },
+      {
+        "forecastDate": "2023-02-01T00:00:00.000Z",
+        "valueInGWh": 626.8
+      },
+      {
+        "forecastDate": "2023-03-01T00:00:00.000Z",
+        "valueInGWh": 600
+      },
+      {
+        "forecastDate": "2023-04-01T00:00:00.000Z",
+        "valueInGWh": 448
+      },
+      {
+        "forecastDate": "2023-05-01T00:00:00.000Z",
+        "valueInGWh": 404
+      },
+      {
+        "forecastDate": "2023-06-01T00:00:00.000Z",
+        "valueInGWh": 399
+      },
+      {
+        "forecastDate": "2023-07-01T00:00:00.000Z",
+        "valueInGWh": 354
+      },
+      {
+        "forecastDate": "2023-08-01T00:00:00.000Z",
+        "valueInGWh": 382.9
+      },
+      {
+        "forecastDate": "2023-09-01T00:00:00.000Z",
+        "valueInGWh": 279
+      },
+      {
+        "forecastDate": "2023-10-01T00:00:00.000Z",
+        "valueInGWh": 403
+      },
+      {
+        "forecastDate": "2023-11-01T00:00:00.000Z",
+        "valueInGWh": 488
+      },
+      {
+        "forecastDate": "2023-12-01T00:00:00.000Z",
+        "valueInGWh": 728.5
+      }
+    ],
+    "inflow": [
+      {
+        "forecastDate": "2023-01-01T00:00:00.000Z",
+        "valueInGWh": 270.63
+      },
+      {
+        "forecastDate": "2023-02-01T00:00:00.000Z",
+        "valueInGWh": 145.8
+      },
+      {
+        "forecastDate": "2023-03-01T00:00:00.000Z",
+        "valueInGWh": 139.3
+      },
+      {
+        "forecastDate": "2023-04-01T00:00:00.000Z",
+        "valueInGWh": 297.5
+      },
+      {
+        "forecastDate": "2023-05-01T00:00:00.000Z",
+        "valueInGWh": 342.6
+      },
+      {
+        "forecastDate": "2023-06-01T00:00:00.000Z",
+        "valueInGWh": 397.2
+      },
+      {
+        "forecastDate": "2023-07-01T00:00:00.000Z",
+        "valueInGWh": 290.1
+      },
+      {
+        "forecastDate": "2023-08-01T00:00:00.000Z",
+        "valueInGWh": 261.5
+      },
+      {
+        "forecastDate": "2023-09-01T00:00:00.000Z",
+        "valueInGWh": 345.4
+      },
+      {
+        "forecastDate": "2023-10-01T00:00:00.000Z",
+        "valueInGWh": 397.8
+      },
+      {
+        "forecastDate": "2023-11-01T00:00:00.000Z",
+        "valueInGWh": 416.9
+      },
+      {
+        "forecastDate": "2023-12-01T00:00:00.000Z",
+        "valueInGWh": 471.9
+      }
+    ],
+    "drawdown": [
+      {
+        "forecastDate": "2023-01-01T00:00:00.000Z",
+        "valueInGWh": -0.1
+      },
+      {
+        "forecastDate": "2023-02-01T00:00:00.000Z",
+        "valueInGWh": -120.2
+      },
+      {
+        "forecastDate": "2023-03-01T00:00:00.000Z",
+        "valueInGWh": -152
+      },
+      {
+        "forecastDate": "2023-04-01T00:00:00.000Z",
+        "valueInGWh": -45.4
+      },
+      {
+        "forecastDate": "2023-05-01T00:00:00.000Z",
+        "valueInGWh": -5.5
+      },
+      {
+        "forecastDate": "2023-06-01T00:00:00.000Z",
+        "valueInGWh": 86.5
+      },
+      {
+        "forecastDate": "2023-07-01T00:00:00.000Z",
+        "valueInGWh": 28.9
+      },
+      {
+        "forecastDate": "2023-08-01T00:00:00.000Z",
+        "valueInGWh": 12.1
+      },
+      {
+        "forecastDate": "2023-09-01T00:00:00.000Z",
+        "valueInGWh": 123.8
+      },
+      {
+        "forecastDate": "2023-10-01T00:00:00.000Z",
+        "valueInGWh": 84.8
+      },
+      {
+        "forecastDate": "2023-11-01T00:00:00.000Z",
+        "valueInGWh": 175.7
+      },
+      {
+        "forecastDate": "2023-12-01T00:00:00.000Z",
+        "valueInGWh": 63.1
+      }
+    ]
+  },
+  "message": "OK"
+}

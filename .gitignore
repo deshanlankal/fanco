@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+*.har
+api_docs/local_server.json
+.github/modernize/.runtime/
+pucsl_api_swagger.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,53 @@
+{
+  "data": [
+    {
+      "forecastDate": "2022-12-31T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-01-31T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-02-28T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-03-31T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-04-30T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-05-31T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-06-30T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-07-31T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-08-31T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-09-30T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-10-31T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    },
+    {
+      "forecastDate": "2023-11-30T18:30:00.000Z",
+      "totalForecastedDemandInGwh": null
+    }
+  ],
+  "message": "OK"
+}
