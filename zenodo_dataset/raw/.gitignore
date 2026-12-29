@@ -1,0 +1,3 @@
+# Keep the original download local until its size and storage method are reviewed.
+*
+!.gitignore
