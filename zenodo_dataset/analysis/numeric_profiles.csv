@@ -1,0 +1,269 @@
+file,field,valid,sum,min,max,negative,zero,invalid_numeric,mean
+consumption_data/non_smart_meter/monthly_consumption.csv,consumption,100985,12334724.0,0.0,3025.0,0,2332,0,122.14412041392286
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,avgcurrent(v),8127767,5302405.9783999985,-25.15,39.313,150264,1034526,0,0.65238164164893
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,avgexportkw(kw),9377493,-250717.5181999999,-43.5945,10.0385,121942,9056648,0,-0.02673609227967431
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,avgimportkw(kw),9377493,2232708.8664,0.0,41.296,0,1510617,0,0.23809229891187336
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,avgvoltage(v),8127767,1896937654.3439,123.0,348.2001,0,0,0,233.38976798226375
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,exportkvarh(kvarh),1080900,3214332038.0309005,0.0,269253.61,0,62518,0,2973.755239181146
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,exportkwh(kwh),9435755,16119236168.424599,0.0,163048.632,0,7948331,0,1708.3144028670306
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,importkvarh(kvarh),1080900,4476935978.899301,0.0,145991.045,0,83374,0,4141.85954195513
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,importkwh(kwh),9435755,37863920327.69679,0.0,381744.22,0,21116,0,4012.8129998814925
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,phaseainstcurrent(a),1307988,805182.6243,-80.569,88.849,145881,234181,0,0.615588693703612
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,phaseainstvoltage(v),1307988,304915755.4411002,0.0,264.6,0,142,0,233.11815967814704
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,phasebinstcurrent(a),1080900,786484.4463000001,-90.266,88.288,115497,247544,0,0.727619989175687
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,phasebinstvoltage(v),1080900,239382972.51920003,0.0,264.7,0,57137,0,221.46634519307986
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,phasecinstcurrent(a),1080900,1018222.3821,-83.282,89.664,120721,264909,0,0.9420134907021926
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,phasecinstvoltage(v),1080900,238931956.217,0.0,264.7,0,57132,0,221.04908522249977
+consumption_data/smart_meter/15min_interval/smart_15min_1.csv,powerfactor,9049368,6887323.252600001,-1.0,1.0,302321,634,0,0.7610833433450823
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,avgcurrent(v),13352792,9266513.839900002,-25.546,37.705,464998,1682579,0,0.6939757497832665
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,avgexportkw(kw),16402187,333534.9849,-40.8439,29.085,304784,15265796,0,0.020334787360978143
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,avgimportkw(kw),16402187,5017016.444700002,0.0,43.2648,0,2889430,0,0.30587484734200393
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,avgvoltage(v),13352792,3104929020.637101,116.7,333.6,0,0,0,232.5303217961533
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,exportkvarh(kvarh),2714778,4017706282.2005,0.0,269312.1,0,62548,0,1479.9391634234917
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,exportkwh(kwh),16425676,43612412191.38738,0.0,187144.014,0,12553349,0,2655.136518666713
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,importkvarh(kvarh),2714778,10702903443.965202,0.0,170976.893,0,102592,0,3942.4599153099084
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,importkwh(kwh),16425676,88764782012.1096,0.0,422279.87,0,55632,0,5404.026112052229
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,phaseainstcurrent(a),3117080,1702486.2553999997,-72.445,87.0701,504898,499107,0,0.5461798399142787
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,phaseainstvoltage(v),3117080,713179746.9628001,0.0,268.0,0,63684,0,228.7973831158649
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,phasebinstcurrent(a),2714092,2094242.1411000004,-72.754,86.649,439848,406171,0,0.7716179632451665
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,phasebinstvoltage(v),2714092,621054443.8523,0.0,265.5,0,63847,0,228.8258628861144
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,phasecinstcurrent(a),2714092,1945251.0725000007,-74.607,87.626,462128,453036,0,0.7167225991233903
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,phasecinstvoltage(v),2714092,620829212.5389997,0.0,263.3,0,60407,0,228.74287700601147
+consumption_data/smart_meter/15min_interval/smart_15min_2.csv,powerfactor,15628010,11160807.1338,-1.0,1.0,1028831,1938,0,0.7141540819208587
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,avgcurrent(v),16525151,11072690.769799996,-25.404,37.3461,513293,1892711,0,0.670050807390504
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,avgexportkw(kw),19533974,282504.38190000004,-43.4654,30.8044,308628,18390592,0,0.014462207326578812
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,avgimportkw(kw),19533974,4780905.142799999,0.0,36.8033,0,3159980,0,0.2447482085724082
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,avgvoltage(v),16525151,3844764737.773601,118.1001,334.9001,0,0,0,232.66139823918107
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,exportkvarh(kvarh),2576355,9680588256.041603,0.0,269353.84,0,8965,0,3757.474515756409
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,exportkwh(kwh),19751849,56269386849.818306,0.0,228013.017,0,15380254,0,2848.8161715806104
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,importkvarh(kvarh),2576355,9341366517.069899,0.0,145541.873,0,46770,0,3625.807203227
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,importkwh(kwh),19751849,110699484282.75273,0.0,476719.04,0,43101,0,5604.512482996034
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,phaseainstcurrent(a),3215129,1569419.1436,-60.431,102.9721,496593,401480,0,0.48813566845995915
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,phaseainstvoltage(v),3215129,750324671.5576,0.0,268.8,0,483,0,233.3731155289881
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,phasebinstcurrent(a),2575965,1100980.8445999997,-60.347,102.7011,450102,316666,0,0.4274052033315669
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,phasebinstvoltage(v),2575965,601807923.8496999,0.0,268.0,0,4679,0,233.6242626936701
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,phasecinstcurrent(a),2575965,432066.5066,-60.881,103.081,468640,387689,0,0.16772996007321528
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,phasecinstvoltage(v),2575965,601417574.0036998,0.0,266.7,0,4331,0,233.47272730945483
+consumption_data/smart_meter/15min_interval/smart_15min_3.csv,powerfactor,19126190,13868959.879899994,-1.0,1.0,1086811,7026,0,0.7251292536516679
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,FREQUENCY (Hz),1115225,55804702.80629999,48.96,50.47,0,0,2,50.03896326418435
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,PHASE_A_CURRENT (A),1115228,1158214.9844000002,-61.996,52.846,4728,121645,0,1.0385454672945802
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,PHASE_A_VOLTAGE (V),1115228,259409756.14499998,0.0,259.5,0,3,0,232.6069253506906
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,PHASE_B_CURRENT (A),128658,202254.9993,-62.985,51.49,2356,16122,0,1.5720359348038986
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,PHASE_B_VOLTAGE (V),128656,29965082.630800005,0.0,255.1001,0,343,0,232.90855172553168
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,PHASE_C_CURRENT (A),128658,204248.6579,-61.848,55.495,2815,18557,0,1.587531734520978
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,PHASE_C_VOLTAGE (V),128657,29919477.555700004,0.0,252.0,0,343,0,232.55227119939065
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TOTAL_EXPORT (kWh),1115227,1504471008.7461002,0.0,126158.762,0,893617,0,1349.0267082361709
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TOTAL_EXPORT - PV1 (kWh),1115229,1439283369.9929,0.0,126034.325,0,894616,0,1290.5720439415581
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TOTAL_IMPORT (kWh),1115226,3115925286.6702,0.0,344670.76,0,3515,1,2793.985512057825
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TOTAL_IMPORT - PV1 (kWh),1115230,3011977282.0684996,0.0,344318.02,0,5444,0,2700.7678075988806
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR1_TOTAL_EXPORT (kWh),1115225,1493384091.7038002,0.0,126158.762,0,895737,0,1339.087710286086
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR1_TOTAL_EXPORT - PV1 (kWh),1115229,1428233720.6639001,0.0,126034.325,0,896737,0,1280.6640794526506
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR1_TOTAL_IMPORT (kWh),1115227,1523457938.3539999,0.0,209090.13,0,3928,0,1366.051878544906
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR1_TOTAL_IMPORT - PV1 (kWh),1115229,1474891943.1927,0.0,208862.45,0,5771,0,1322.5014263372814
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR2_TOTAL_EXPORT (kWh),1115229,3529443.653,0.0,3222.06,0,1089049,0,3.164770332371199
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR2_TOTAL_EXPORT - PV1 (kWh),1115230,3515221.0634,0.0,3222.03,0,1089288,0,3.1520144395326524
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR2_TOTAL_IMPORT (kWh),1115227,647321423.0850999,0.0,58575.02,0,8409,0,580.439159996216
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR2_TOTAL_IMPORT - PV1 (kWh),1115229,624863628.3448,0.0,58556.26,0,10730,0,560.3007349564978
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR3_TOTAL_EXPORT (kWh),1115229,7557411.9322,0.0,4455.76,0,1101099,0,6.776556144253781
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR3_TOTAL_EXPORT - PV1 (kWh),1115230,7536573.1076,0.0,4451.59,0,1101189,0,6.757864393533172
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR3_TOTAL_IMPORT (kWh),1115228,945163197.8726001,0.0,77005.6,0,15276,0,847.5066962743045
+consumption_data/smart_meter/6hour_interval/smart_6hour_1.csv,TR3_TOTAL_IMPORT - PV1 (kWh),1115228,912220026.6216002,0.0,76899.29,0,17391,0,817.9672915507862
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,FREQUENCY (Hz),1319341,66017507.7871,49.2,50.6,0,0,1,50.03824468965946
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,PHASE_A_CURRENT (A),1319343,1380755.3540000003,-64.013,52.289,5089,142720,1,1.0465476786552097
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,PHASE_A_VOLTAGE (V),1319345,306458218.68070006,0.0,342.9001,0,11,0,232.28057762048599
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,PHASE_B_CURRENT (A),164355,258261.63660000003,-65.618,56.481,2585,17796,0,1.5713646472574612
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,PHASE_B_VOLTAGE (V),164354,38269476.817,0.0,257.5,0,429,0,232.84785777650683
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,PHASE_C_CURRENT (A),164355,263708.3104,-66.181,49.622,2511,21094,0,1.6045043375619847
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,PHASE_C_VOLTAGE (V),164352,38202572.6397,0.0,256.28,0,431,0,232.4436127318195
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TOTAL_EXPORT (kWh),1319338,2367202479.1014004,0.0,147048.596,0,1036525,0,1794.2350475021567
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TOTAL_EXPORT - PV1 (kWh),1319341,2422151236.3759003,0.0,1717994.109,0,1038167,0,1835.8796068460695
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TOTAL_IMPORT (kWh),1319342,4713675253.0217,0.0,372907.91,0,4019,0,3572.747061051418
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TOTAL_IMPORT - PV1 (kWh),1319343,4584205604.376801,0.0,372749.25,0,7201,0,3474.612442993824
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR1_TOTAL_EXPORT (kWh),1319343,2350149394.9406,0.0,147048.592,0,1038959,0,1781.3028112784923
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR1_TOTAL_EXPORT - PV1 (kWh),1319341,2311051540.1874,0.0,429504.965,0,1040599,0,1751.6711298954554
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR1_TOTAL_IMPORT (kWh),1319341,2294011153.2062,0.0,230726.79,0,4750,0,1738.7552976874063
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR1_TOTAL_IMPORT - PV1 (kWh),1319344,2232435988.1781,0.0,230579.49,0,8090,0,1692.0802976161638
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR2_TOTAL_EXPORT (kWh),1319342,5806217.0383,0.0,3661.32,0,1280967,0,4.400843025007921
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR2_TOTAL_EXPORT - PV1 (kWh),1319345,163678230.29569998,0.0,2162871.738,0,1281394,0,124.06021949960017
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR2_TOTAL_IMPORT (kWh),1319340,985649472.2934002,0.0,62103.9,0,9396,1,747.0776845190778
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR2_TOTAL_IMPORT - PV1 (kWh),1319344,956421103.7711,0.0,62103.66,0,12999,0,724.9217063715756
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR3_TOTAL_EXPORT (kWh),1319344,11273884.857600002,0.0,5059.93,0,1299181,0,8.545068501922168
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR3_TOTAL_EXPORT - PV1 (kWh),1319342,262075096.29790005,0.0,3435974.722,0,1299121,0,198.6407590282884
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR3_TOTAL_IMPORT (kWh),1319344,1433986480.7121997,0.0,80077.22,0,18608,0,1086.893547635946
+consumption_data/smart_meter/6hour_interval/smart_6hour_2.csv,TR3_TOTAL_IMPORT - PV1 (kWh),1319344,1391060335.8035002,0.0,80066.09,0,22390,0,1054.3575714927267
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,FREQUENCY (Hz),1047073,52406466.7272,48.81,51.68,0,0,0,50.05044225875369
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,PHASE_A_CURRENT (A),1047070,1065758.0935999998,-66.492,94.888,5217,116600,0,1.0178479887686591
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,PHASE_A_VOLTAGE (V),1047072,243833777.6043,0.0,267.2,0,9,0,232.8720256145709
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,PHASE_B_CURRENT (A),138062,213911.01450000002,-71.734,59.491,2499,15506,0,1.5493837152873349
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,PHASE_B_VOLTAGE (V),138061,32223981.549300004,0.0,260.9001,0,295,0,233.4039413686704
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,PHASE_C_CURRENT (A),138062,216736.60550000003,-68.655,65.432,2735,18316,0,1.5698498174733093
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,PHASE_C_VOLTAGE (V),138062,32166495.565400008,0.0,258.4001,0,298,0,232.98587276296163
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TOTAL_EXPORT (kWh),1047073,2330012734.7919,0.0,174973.289,0,815986,0,2225.2629327581744
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TOTAL_EXPORT - PV1 (kWh),1047071,2280562208.3292,0.0,174729.723,0,816678,0,2178.0397015381
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TOTAL_IMPORT (kWh),1047070,4609033397.268201,0.0,404630.17,0,3301,0,4401.838842931419
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TOTAL_IMPORT - PV1 (kWh),1047070,4507000814.8032,0.0,404255.39,0,4416,0,4304.393034661674
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR1_TOTAL_EXPORT (kWh),1047064,2316522532.1741,0.0,174972.803,0,817861,0,2212.3982222424797
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR1_TOTAL_EXPORT - PV1 (kWh),1047067,2267078815.5382004,0.0,174729.237,0,818558,0,2165.1707250235186
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR1_TOTAL_IMPORT (kWh),1047073,2255968671.2888002,0.0,254799.74,0,3380,0,2154.5476497711243
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR1_TOTAL_IMPORT - PV1 (kWh),1047074,2205532738.9561,0.0,254551.48,0,4575,0,2106.3771414017538
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR2_TOTAL_EXPORT (kWh),1047068,4625562.4199,0.0,4165.2,0,1014418,0,4.417633257725382
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR2_TOTAL_EXPORT - PV1 (kWh),1047068,4614377.643000001,0.0,4165.14,0,1014477,0,4.406951261045129
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR2_TOTAL_IMPORT (kWh),1047071,965679899.0901,0.0,65698.05,0,7034,0,922.2678300612853
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR2_TOTAL_IMPORT - PV1 (kWh),1047067,944592444.4714,0.0,65698.0,0,8239,0,902.131806724307
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR3_TOTAL_EXPORT (kWh),1047066,8864574.645399999,0.0,5518.36,0,1030141,0,8.466108770029777
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR3_TOTAL_EXPORT - PV1 (kWh),1047068,8852853.529399998,0.0,5516.38,0,1030202,0,8.45489837278954
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR3_TOTAL_IMPORT (kWh),1047072,1387407765.6906002,0.0,84132.37,0,14751,0,1325.0356858846385
+consumption_data/smart_meter/6hour_interval/smart_6hour_3.csv,TR3_TOTAL_IMPORT - PV1 (kWh),1047072,1356894230.2093,0.0,84005.9,0,16096,0,1295.8939119843717
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,FREQUENCY (Hz),680674,34076962.1193,49.45,50.5,0,0,0,50.06355776671358
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,PHASE_A_CURRENT (A),680674,645633.5360000001,-62.795,70.242,10977,75378,0,0.9485209307245467
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,PHASE_A_VOLTAGE (V),680674,158495143.09640002,0.0,318.6,0,187,0,232.85029705321494
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,PHASE_B_CURRENT (A),92217,126921.78899999999,-60.9,59.378,6071,10778,0,1.3763382998796316
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,PHASE_B_VOLTAGE (V),92217,21490455.4789,0.0,261.0,0,414,0,233.04223168070965
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,PHASE_C_CURRENT (A),92217,126482.683,-62.68,62.351,5498,12610,0,1.3715766398820175
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,PHASE_C_VOLTAGE (V),92217,21497338.186800003,0.0,257.8,0,226,0,233.11686767949513
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TOTAL_EXPORT (kWh),680674,1911826902.4428997,0.0,205453.769,0,521305,0,2808.7262073223005
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TOTAL_EXPORT - PV1 (kWh),680674,1870410328.2747002,0.0,205356.5041,0,522196,0,2747.8797901413895
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TOTAL_IMPORT (kWh),680673,3689834730.9897003,0.0,443073.28,0,1617,1,5420.862486083186
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TOTAL_IMPORT - PV1 (kWh),680674,3620060825.5075,0.0,443071.6,0,2523,0,5318.347440195306
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR1_TOTAL_EXPORT (kWh),680674,1903261823.9120998,0.0,205453.181,0,522535,0,2796.1429758035415
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR1_TOTAL_EXPORT - PV1 (kWh),680674,1861863342.9954,0.0,205355.916,0,523416,0,2735.3231399985893
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR1_TOTAL_IMPORT (kWh),680674,1793730148.2579002,0.0,278945.39,0,1620,0,2635.2264788399443
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR1_TOTAL_IMPORT - PV1 (kWh),680674,1761504404.6569,0.0,278945.18,0,2527,0,2587.88260555993
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR2_TOTAL_EXPORT (kWh),680674,2991097.6244,0.0,4740.19,0,657143,0,4.3943174330149235
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR2_TOTAL_EXPORT - PV1 (kWh),680674,4139641.563,0.0,385803.878,0,657417,0,6.081680162603537
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR2_TOTAL_IMPORT (kWh),680674,777748886.5184002,0.0,71801.35,0,3916,0,1142.6158286028262
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR2_TOTAL_IMPORT - PV1 (kWh),680674,762675465.3592999,0.0,71801.35,0,4850,0,1120.4709822312882
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR3_TOTAL_EXPORT (kWh),680674,5573935.534500001,0.0,6083.62,0,668045,0,8.188847428431233
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR3_TOTAL_EXPORT - PV1 (kWh),680674,18141573.3073,0.0,4192288.7801,0,668285,0,26.65236707630966
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR3_TOTAL_IMPORT (kWh),680674,1118371026.0684,0.0,92326.53,0,8903,0,1643.0347362590608
+consumption_data/smart_meter/6hour_interval/smart_6hour_4.csv,TR3_TOTAL_IMPORT - PV1 (kWh),680674,1095880664.2518,0.0,92325.05,0,9841,0,1609.9934245347995
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,FREQUENCY (Hz),279467,13990080.6173,48.96,50.44,0,0,0,50.05986616416249
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,PHASE_A_CURRENT (A),279467,291632.6771,-47.454,55.315,3255,27983,0,1.0435317125098849
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,PHASE_A_VOLTAGE (V),279466,65120471.00370002,0.0,265.2,0,169,1,233.01750840424245
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,PHASE_B_CURRENT (A),47151,67542.4871,-46.278,52.526,2389,3765,0,1.4324719963521453
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,PHASE_B_VOLTAGE (V),47151,10971509.271000002,0.0,251.5,0,283,0,232.68879283578295
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,PHASE_C_CURRENT (A),47151,63633.547900000005,-46.605,55.056,1923,5115,0,1.3495694237661982
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,PHASE_C_VOLTAGE (V),47151,10995410.482099999,0.0,258.3,0,115,0,233.19570066594557
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TOTAL_EXPORT (kWh),279467,1105010478.8681,0.0,217674.644,0,199287,0,3953.992703496656
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TOTAL_EXPORT - PV1 (kWh),279467,1088928025.5849,0.0,211824.015,0,199420,0,3896.4458257500883
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TOTAL_IMPORT (kWh),279467,1830974355.8156,0.0,460331.93,0,742,0,6551.66569153281
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TOTAL_IMPORT - PV1 (kWh),279467,1804296569.0879002,0.0,449459.25,0,996,0,6456.2061677690035
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR1_TOTAL_EXPORT (kWh),279467,1100250349.9176002,0.0,217674.056,0,199728,0,3936.9598196481165
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR1_TOTAL_EXPORT - PV1 (kWh),279467,1084173180.6588001,0.0,211823.427,0,199866,0,3879.431849409054
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR1_TOTAL_IMPORT (kWh),279467,867634338.4033,0.0,288989.61,0,742,0,3104.603901009064
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR1_TOTAL_IMPORT - PV1 (kWh),279467,854718854.7223,0.0,283157.28,0,996,0,3058.38920059363
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR2_TOTAL_EXPORT (kWh),279467,1611314.9625999997,0.0,4907.51,0,267589,0,5.765671662843912
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR2_TOTAL_EXPORT - PV1 (kWh),279467,1608725.0258000002,0.0,4823.83,0,267589,0,5.756404247370889
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR2_TOTAL_IMPORT (kWh),279467,395301327.2981,0.0,74980.09,0,1403,0,1414.4830241069608
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR2_TOTAL_IMPORT - PV1 (kWh),279467,389622899.4942,0.0,72815.31,0,1698,0,1394.1642465629216
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR3_TOTAL_EXPORT (kWh),279467,3148787.9173999997,0.0,6257.92,0,272006,0,11.267118899190244
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR3_TOTAL_EXPORT - PV1 (kWh),279467,3146092.4708000002,0.0,6167.97,0,272006,0,11.257473944329742
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR3_TOTAL_IMPORT (kWh),279467,568038580.3393,0.0,96362.22,0,3660,0,2032.5783736158473
+consumption_data/smart_meter/6hour_interval/smart_6hour_5.csv,TR3_TOTAL_IMPORT - PV1 (kWh),279467,559954661.6024001,0.0,93486.65,0,3973,0,2003.6521721791842
+survey_data/wave_1/w1_ac_roster.csv,btu_of_the_ac,618,5910599.0,0.0,100000.0,0,67,0,9564.076051779935
+survey_data/wave_1/w1_ac_roster.csv,no_of_hours_ac_was_on_during_daytime_last_week,1171,2633.83,0.0,70.0,0,993,0,2.2492143467122117
+survey_data/wave_1/w1_ac_roster.csv,no_of_hours_ac_was_on_during_night_last_week,1171,20329.83,0.0,98.0,0,499,0,17.361084543125536
+survey_data/wave_1/w1_ac_roster.csv,wattage_of_the_ac,815,466075.0,0.0,18000.0,0,610,0,571.8711656441718
+survey_data/wave_1/w1_appliances.csv,no_of_hours_used_during_last_week,31819,707015.957,0.0,168.0,0,7837,0,22.219930136082215
+survey_data/wave_1/w1_demographics.csv,age,16270,624652.0,0.0,98.0,0,149,0,38.39287031346036
+survey_data/wave_1/w1_demographics.csv,no_of_hours_stayed_at_home_during_last_week,16270,2031272.676,0.0,168.0,0,699,0,124.84773669330055
+survey_data/wave_1/w1_electricity_generation_water_heating_cooking.csv,no_of_units_generated_by_solar_system,195,86842.70000000001,0.0,2500.0,0,22,0,445.3471794871796
+survey_data/wave_1/w1_fan_roster.csv,no_of_hours_fan_was_on_during_daytime_last_week,13525,95606.178,0.0,70.0,0,8917,0,7.06884865064695
+survey_data/wave_1/w1_fan_roster.csv,no_of_hours_fan_was_on_during_night_last_week,13525,369121.05,0.0,98.0,0,4647,0,27.291759704251387
+survey_data/wave_1/w1_household_information_and_history.csv,floor_area,4037,5474903.305,100.0,9000.0,0,0,0,1356.1811506068861
+survey_data/wave_1/w1_household_information_and_history.csv,floor_which_house_located,93,258.0,0.0,11.0,0,17,0,2.774193548387097
+survey_data/wave_1/w1_household_information_and_history.csv,no_of_electricity_meters,4063,4373.0,1.0,7.0,0,0,0,1.0762983017474772
+survey_data/wave_1/w1_household_information_and_history.csv,no_of_household_members,4063,16270.0,1.0,13.0,0,0,0,4.0044302239724345
+survey_data/wave_1/w1_household_information_and_history.csv,no_of_storeys,249,435.0,0.0,5.0,0,35,0,1.7469879518072289
+survey_data/wave_1/w1_household_information_and_history.csv,total_monthly_expenditure_of_last_month,3928,280173450.0,5000.0,275000.0,0,0,0,71327.25305498982
+survey_data/wave_1/w1_light_roster.csv,no_of_hours_bulb_was_on_during_daytime_last_week,48489,78686.902,0.0,70.0,0,42744,0,1.6227784033492132
+survey_data/wave_1/w1_light_roster.csv,no_of_hours_bulb_was_on_during_night_last_week,48489,800802.71496,0.0,98.0,0,13926,0,16.515141887025923
+survey_data/wave_1/w1_light_roster.csv,wattage_of_the_bulb,39255,682526.0,0.0,908.0,0,8576,0,17.386982549993633
+survey_data/wave_1/w1_room_roster.csv,no_of_ACs_in_the_room,33391,1171.0,0.0,4.0,0,32305,0,0.035069330058997934
+survey_data/wave_1/w1_room_roster.csv,no_of_bulbs_in_the_room,33391,57868.0,0.0,20.0,0,2257,0,1.7330418376209158
+survey_data/wave_1/w1_room_roster.csv,no_of_bulbs_used_during_last_week,9805,10132.0,0.0,11.0,0,1291,0,1.033350331463539
+survey_data/wave_1/w1_room_roster.csv,no_of_doors_opened_to_external_environment,33391,16721.0,0.0,90.0,0,19548,0,0.5007636788356143
+survey_data/wave_1/w1_room_roster.csv,no_of_fans_in_the_room,33391,13525.0,0.0,10.0,0,21657,0,0.40504926477194453
+survey_data/wave_1/w1_room_roster.csv,no_of_windows,33391,53283.0,0.0,52.0,0,12279,0,1.5957293881584858
+survey_data/wave_1/w1_room_roster.csv,storey_which_the_room_located,33391,9033.0,0.0,18.0,0,26381,0,0.27052199694528467
+survey_data/wave_2/w2_ac_roster.csv,BTU_of_the_AC,854,5403100.0,0.0,60000.0,0,23,0,6326.814988290398
+survey_data/wave_2/w2_ac_roster.csv,no_of_hours_bulbs_was_on_during_daytime_last_week,854,2900.25,0.0,70.0,0,692,0,3.396077283372365
+survey_data/wave_2/w2_ac_roster.csv,no_of_hours_bulbs_was_on_during_night_last_week,854,14615.04,0.0,98.0,0,362,0,17.113629976580796
+survey_data/wave_2/w2_appliance_usage.csv,no_of_hours_used_during_last_week,24630,4629145.832,0.0,999.0,0,1,0,187.94745562322373
+survey_data/wave_2/w2_changed_appliances.csv,new_no_of_appliances,3025,1393.0,0.0,20.0,0,2280,0,0.460495867768595
+survey_data/wave_2/w2_changed_appliances.csv,no_of_appliance_in_w1,39142,45321.0,1.0,10.0,0,0,0,1.1578611210464462
+survey_data/wave_2/w2_changed_rooms.csv,new_no_of_rooms,249,346.0,1.0,4.0,0,0,0,1.3895582329317269
+survey_data/wave_2/w2_changed_rooms.csv,no_of_rooms_in_w1,35010,31403.0,0.0,13.0,0,15214,0,0.8969722936303913
+survey_data/wave_2/w2_electricity_generation.csv,capacity_of_the_solar_system,312,196418.0,0.0,10000.0,0,124,0,629.5448717948718
+survey_data/wave_2/w2_fan_roster.csv,no_of_hours_bulbs_was_on_during_daytime_last_week,10938,327348.51,0.0,98.0,0,3422,0,29.927638507953922
+survey_data/wave_2/w2_fan_roster.csv,no_of_hours_bulbs_was_on_during_night_last_week,10938,81525.985,0.0,70.0,0,6756,0,7.453463613091973
+survey_data/wave_2/w2_household_information.csv,last_month_expenditure,3437,253488840.0,12000.0,350000.0,0,0,64,73752.93569973814
+survey_data/wave_2/w2_household_information.csv,new_floor_area,61,70342.25,384.0,3200.0,0,0,0,1153.1516393442623
+survey_data/wave_2/w2_household_information.csv,new_household_members,3501,708.0,0.0,12.0,0,3138,0,0.20222793487574978
+survey_data/wave_2/w2_household_information.csv,new_no_of_storeys,4,2001.0,1.0,999.0,0,0,0,500.25
+survey_data/wave_2/w2_household_information.csv,no_of_electricity_meters,41,83.0,2.0,3.0,0,0,0,2.024390243902439
+survey_data/wave_2/w2_light_roster.csv,no_of_hours_bulbs_was_on_during_daytime_last_week,27510,56545.47,0.0,70.0,0,23080,0,2.05545147219193
+survey_data/wave_2/w2_light_roster.csv,no_of_hours_bulbs_was_on_during_night_last_week,27510,545228.637,0.0,98.0,0,1146,0,19.81928887677208
+survey_data/wave_2/w2_light_roster.csv,wattage_of_the_bulb,27510,8835869.5,0.0,999.0,0,1760,0,321.1875499818248
+survey_data/wave_2/w2_members_who_were_in_w1.csv,no_of_hours_stayed_at_home_during_last_week,13332,1648390.9300000002,0.0,168.0,0,686,0,123.64168391839185
+survey_data/wave_2/w2_new_household_members.csv,age,708,23886.0,0.0,92.0,0,37,0,33.73728813559322
+survey_data/wave_2/w2_new_household_members.csv,no_of_hours_stayed_at_home_during_last_week,708,88751.25,0.0,168.0,0,19,0,125.35487288135593
+survey_data/wave_2/w2_new_household_members.csv,year_of_birth,708,1409106.0,1932.0,2024.0,0,0,0,1990.2627118644068
+survey_data/wave_2/w2_room_roster.csv,no_of_ACs_in_the_room,29100,848.0,0.0,3.0,0,28286,0,0.029140893470790376
+survey_data/wave_2/w2_room_roster.csv,no_of_bulbs_in_the_room,29100,44638.0,0.0,20.0,0,1572,0,1.5339518900343643
+survey_data/wave_2/w2_room_roster.csv,no_of_bulbs_used_last_week,26044,24340.0,0.0,11.0,0,4904,0,0.9345722623252957
+survey_data/wave_2/w2_room_roster.csv,no_of_doors_opened_to_external_environment,4532,2434.0,0.0,11.0,0,2461,0,0.5370697263901147
+survey_data/wave_2/w2_room_roster.csv,no_of_fans_in_the_room,29100,10880.0,0.0,6.0,0,19266,0,0.3738831615120275
+survey_data/wave_2/w2_room_roster.csv,no_of_windows,4532,7167.0,0.0,36.0,0,2216,0,1.5814210061782876
+survey_data/wave_2/w2_room_roster.csv,storey_which_the_room_located,12780,687.0,0.0,11.0,0,12204,0,0.05375586854460094
+survey_data/wave_3/w3_ac_roster.csv,BTU_of_the_AC,702,316000004372801.0,0.0,999999999999.0,0,10,0,450142456371.5114
+survey_data/wave_3/w3_ac_roster.csv,is_room_fully_sealed,702,775.0,1.0,3.0,0,0,0,1.103988603988604
+survey_data/wave_3/w3_ac_roster.csv,is_the_AC_inverter_or_not,587,695.0,1.0,2.0,0,0,0,1.1839863713798977
+survey_data/wave_3/w3_ac_roster.csv,no_of_hours_AC_was_on_during_daytime_last_week,702,2261.25,0.0,70.0,0,546,0,3.2211538461538463
+survey_data/wave_3/w3_ac_roster.csv,no_of_hours_AC_was_on_during_night_last_week,702,11470.2,0.0,98.0,0,286,0,16.33931623931624
+survey_data/wave_3/w3_ac_roster.csv,type_of_the_AC,702,2037.0,1.0,6.0,0,0,0,2.9017094017094016
+survey_data/wave_3/w3_appliance_usage.csv,no_of_hours_used_during_last_week,25707,7220455.579499999,0.0,999.0,0,323,0,280.8750760298751
+survey_data/wave_3/w3_changed_appliances.csv,new_no_of_appliances,2550,819.0,0.0,14.0,0,2056,0,0.3211764705882353
+survey_data/wave_3/w3_changed_appliances.csv,no_of_appliance_in_w2,37484,43327.0,1.0,10.0,0,0,0,1.1558798420659482
+survey_data/wave_3/w3_changed_rooms.csv,new_no_of_rooms,754,92.0,0.0,10.0,0,707,0,0.1220159151193634
+survey_data/wave_3/w3_changed_rooms.csv,no_of_rooms_in_w2,33980,27915.0,0.0,13.0,0,15632,0,0.8215126545026487
+survey_data/wave_3/w3_demolished_rooms.csv,no_of_rooms,5,7.0,1.0,2.0,0,0,0,1.4
+survey_data/wave_3/w3_electricity_billing_info.csv,no_of_red_notices,3398,2314.0,0.0,15.0,0,2451,0,0.6809888169511478
+survey_data/wave_3/w3_electricity_billing_info.csv,target_bill_value,726,2515826.0,0.0,36800.0,0,19,0,3465.3250688705234
+survey_data/wave_3/w3_electricity_billing_info.csv,target_number_of_units,726,67206.0,1.0,500.0,0,0,0,92.5702479338843
+survey_data/wave_3/w3_electricity_generation.csv,aware_of_no_of_units_generated_by_solar_system,281,99.0,0.0,1.0,0,182,0,0.35231316725978645
+survey_data/wave_3/w3_electricity_generation.csv,capacity_of_the_solar_system,281,216227.0,0.0,9999.0,0,140,0,769.491103202847
+survey_data/wave_3/w3_electricity_generation.csv,had_solar_energy_when_w2_was_done,3398,6535.0,1.0,2.0,0,0,0,1.9231901118304886
+survey_data/wave_3/w3_electricity_generation.csv,increased_or_decreased_no_of_panels_after_w1,250,731.0,1.0,3.0,0,0,0,2.924
+survey_data/wave_3/w3_electricity_generation.csv,installed_a_solar_system_after_w1,3137,6243.0,1.0,2.0,0,0,0,1.9901179470832004
+survey_data/wave_3/w3_electricity_generation.csv,no_of_units_generated_last_month,99,44513.0,0.0,2500.0,0,11,0,449.62626262626264
+survey_data/wave_3/w3_electricity_generation.csv,solar_energy_used_for_car_charging,2,12.0,5.0,7.0,0,0,0,6.0
+survey_data/wave_3/w3_electricity_generation.csv,solar_energy_used_for_cooking,4,14.0,2.0,7.0,0,0,0,3.5
+survey_data/wave_3/w3_electricity_generation.csv,solar_energy_used_for_outdoor_lighting,2,6.0,3.0,3.0,0,0,0,3.0
+survey_data/wave_3/w3_electricity_generation.csv,solar_energy_used_for_water_heating,34,99.0,1.0,7.0,0,0,0,2.911764705882353
+survey_data/wave_3/w3_electricity_generation.csv,solar_system_inverter_or_non_inverter,281,202.0,0.0,1.0,0,79,0,0.7188612099644128
+survey_data/wave_3/w3_electricity_generation.csv,solar_system_ongrid_or_offgrid,281,403.0,1.0,9.0,0,0,0,1.4341637010676156
+survey_data/wave_3/w3_electricity_generation.csv,still_have_the_solar_system_from_w1,261,272.0,1.0,2.0,0,0,0,1.0421455938697317
+survey_data/wave_3/w3_fan_roster.csv,no_of_hours_fans_was_on_during_daytime_last_week,10386,306409.93,0.0,98.0,0,3180,0,29.502207779703447
+survey_data/wave_3/w3_fan_roster.csv,no_of_hours_fans_was_on_during_night_last_week,10386,78347.295,0.0,70.0,0,6143,0,7.543548526863085
+survey_data/wave_3/w3_fan_roster.csv,type_of_the_fan,10386,21912.0,1.0,7.0,0,0,0,2.1097631426920853
+survey_data/wave_3/w3_household_information.csv,last_month_expenditure,3317,265862304.0,15000.0,5000000.0,0,0,81,80151.43322279167
+survey_data/wave_3/w3_household_information.csv,new_floor_area,24,10000000016362.0,650.0,999999999999.0,0,0,0,416666667348.4167
+survey_data/wave_3/w3_household_information.csv,new_household_members,3398,449.0,0.0,8.0,0,3140,0,0.13213655091230136
+survey_data/wave_3/w3_household_information.csv,new_no_of_storeys,2,3.0,0.0,3.0,0,1,0,1.5
+survey_data/wave_3/w3_household_information.csv,no_of_electricity_meters,6,14.0,2.0,4.0,0,0,0,2.3333333333333335
+survey_data/wave_3/w3_light_roster.csv,no_of_hours_bulbs_was_on_during_daytime_last_week,26548,53264.096000000005,0.0,70.0,0,22734,0,2.0063317764050024
+survey_data/wave_3/w3_light_roster.csv,no_of_hours_bulbs_was_on_during_night_last_week,26548,547047.628,0.0,98.0,0,822,0,20.60598267289438
+survey_data/wave_3/w3_light_roster.csv,type_of_the_bulb,26548,78209.0,1.0,9.0,0,0,0,2.9459469639897544
+survey_data/wave_3/w3_light_roster.csv,wattage_of_the_bulb,26548,183399.0,0.0,301.0,0,11067,0,6.908204007834865
+survey_data/wave_3/w3_members_who_were_in_w2.csv,no_of_hours_stayed_at_home_during_last_week,13071,1667905.8900000001,0.0,168.0,0,661,0,127.6035414275878
+survey_data/wave_3/w3_new_household_members.csv,age,449,18253.0,0.0,96.0,0,21,0,40.652561247216035
+survey_data/wave_3/w3_new_household_members.csv,no_of_hours_stayed_at_home_during_last_week,449,57623.17,0.0,168.0,0,13,0,128.33668151447662
+survey_data/wave_3/w3_new_household_members.csv,year_of_birth,449,890523.0,1928.0,2024.0,0,0,0,1983.347438752784
+survey_data/wave_3/w3_room_roster.csv,no_of_ACs_in_the_room,27984,700.0,0.0,3.0,0,27294,0,0.02501429388221841
+survey_data/wave_3/w3_room_roster.csv,no_of_bulbs_in_the_room,27984,46113.0,0.0,20.0,0,2126,0,1.6478344768439108
+survey_data/wave_3/w3_room_roster.csv,no_of_bulbs_used_last_week,27984,26549.0,0.0,15.0,0,5093,0,0.9487206975414523
+survey_data/wave_3/w3_room_roster.csv,no_of_doors_opened_to_external_environment,38,19.0,0.0,3.0,0,21,0,0.5
+survey_data/wave_3/w3_room_roster.csv,no_of_fans_in_the_room,27983,10371.0,0.0,5.0,0,18600,0,0.37061787513847694
+survey_data/wave_3/w3_room_roster.csv,no_of_windows,38,33.0,0.0,7.0,0,21,0,0.868421052631579
+survey_data/wave_3/w3_room_roster.csv,storey_which_the_room_located,38,7.0,0.0,1.0,0,31,0,0.18421052631578946

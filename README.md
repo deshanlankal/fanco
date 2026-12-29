@@ -1,5 +1,7 @@
 # fanco
 
+> **Zenodo-dataset branch:** The newly added household consumption and survey dataset is documented in [zenodo_dataset/README.md](zenodo_dataset/README.md), with [52 new figures](zenodo_dataset/VISUALIZATION_INDEX.md), verified Git LFS archive parts, original creator attribution and full-file summaries. The PUCSL material below remains a separate dataset.
+
 Public electricity generation and demand data for Sri Lanka, collected from the Public Utilities Commission of Sri Lanka (PUCSL).
 
 This repository contains the collection script, original downloaded reports, a combined Excel workbook, a readable CSV export, API documentation, and reproducible static visualizations. **This is a stored research snapshot collected on 16 November 2026. It is not a live feed.**

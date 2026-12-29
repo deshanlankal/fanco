@@ -1,3 +1,5 @@
-# Keep the original download local until its size and storage method are reviewed.
+# Original ZIP and extracted files stay local; verified archive parts use Git LFS.
 *
 !.gitignore
+!archive_parts/
+!archive_parts/*.part

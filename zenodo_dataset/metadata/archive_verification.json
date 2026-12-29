@@ -1,0 +1,14 @@
+{
+  "archive_name": "data.zip",
+  "archive_bytes": 1184468558,
+  "published_checksum": "md5:dcdac5809b4da6b6362519d33112a5f9",
+  "archive_md5": "dcdac5809b4da6b6362519d33112a5f9",
+  "archive_sha256": "166192727eb485b01d67f5ac93ba65f4a8c846e67c0b77df66526de3c385a64a",
+  "extracted_files": 87,
+  "extracted_bytes": 5793053256,
+  "all_extracted_sizes_and_crcs_match": true,
+  "source": "https://zenodo.org/records/15023048",
+  "license": {
+    "id": "cc-by-4.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_archive_checksum_verified": true,
+  "original_extracted_file_integrity_verified": 87,
+  "csv_profiles_verified": 46,
+  "publisher_smart_row_counts_match": true,
+  "numeric_statistics_and_missingness_consistent": true,
+  "png_files_verified": 52,
+  "documentation_links_valid": true,
+  "part_sizes_total_original_archive": true,
+  "source_values_unchanged": true,
+  "smart_duplicate_scope": "Within each 250000-row chunk; global deduplication not claimed."
+}

@@ -1,0 +1,61 @@
+{
+  "monthly_rows": 101575,
+  "monthly_households": 4063,
+  "monthly_periods": 25,
+  "monthly_first": "2022-10-31",
+  "monthly_last": "2024-10-31",
+  "monthly_duplicate_keys": 0,
+  "monthly_negative_values": 0,
+  "survey_waves": [
+    {
+      "wave": 1,
+      "household_table_rows": 4063,
+      "distinct_households": 4063,
+      "dated_households": 4063,
+      "first_survey_date": "2023-12-09",
+      "last_survey_date": "2024-10-24"
+    },
+    {
+      "wave": 2,
+      "household_table_rows": 3501,
+      "distinct_households": 3500,
+      "dated_households": 3515,
+      "first_survey_date": "2024-09-08",
+      "last_survey_date": "2024-12-17"
+    },
+    {
+      "wave": 3,
+      "household_table_rows": 3398,
+      "distinct_households": 3397,
+      "dated_households": 3396,
+      "first_survey_date": "2024-10-18",
+      "last_survey_date": "2025-01-12"
+    }
+  ],
+  "csv_files": 46,
+  "rows_by_kind": {
+    "15min": 45613280,
+    "6hour": 4441793,
+    "documentation": 53,
+    "monthly": 101575,
+    "survey": 601536
+  },
+  "households_by_kind": {
+    "monthly": 4063,
+    "15min": 2938,
+    "6hour": 2950,
+    "wave_1": 4063,
+    "wave_2": 3500,
+    "wave_3": 3397
+  },
+  "source_root_convention": "folder containing consumption_data and survey_data",
+  "chunk_size": 250000,
+  "smart_distribution_sampling": "every 997th source row; plots cap at 5000 values using seed 15023048",
+  "overview_figures": 6,
+  "file_profile_figures": 46,
+  "smart_duplicate_check_scope": "within each 250000-row chunk only; not a global uniqueness guarantee",
+  "invalid_dates": 0,
+  "monthly_missing_consumption": 590,
+  "monthly_invalid_numeric_consumption": 0,
+  "monthly_thousands_formatted_values": 57
+}

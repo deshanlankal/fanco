@@ -1,0 +1,54 @@
+﻿data_type,interval,feature,description
+non_smart_meter,monthly,household_ID,Unique household identifier
+,,month,Year-Month format (YYYY-MM)
+,,consumption,Total consumed units in kilowatts (KW)
+smart_meter,15 minutes,household_ID,Unique household identifier
+,,date,Date of the reading
+,,time,time of the reading
+,,importkwh(kwh),
+,,exportkwh(kwh),
+,,importkvarh(kvarh),
+,,exportkvarh(kvarh),
+,,powerfactor,
+,,avgcurrent(v),
+,,avgexportkw(kw),
+,,avgimportkw(kw),
+,,avgvoltage(v),
+,,phaseainstcurrent(a),
+,,phaseainstvoltage(v),
+,,phasebinstcurrent(a),
+,,phasebinstvoltage(v),
+,,phasecinstcurrent(a),
+,,phasecinstvoltage(v),
+smart_meter,6 hours,household_ID,Unique household identifier
+,,BRANCH,Branch of the service provider
+,,DEPOT,
+,,substation_ID,transformer id
+,,SUB_TYPE,
+,,E_BILLING,
+,,EXPORT,exporting or not
+,,DATE,Date of the reading
+,,TIME,time of the reading
+,,TOTAL_IMPORT (kWh),Total Cumulative consumed energy units
+,,TOTAL_EXPORT (kWh),Total Cumulative generated energy units
+,,TOTAL_IMPORT - PV1 (kWh),Total consumed energy units as at 1st of the given month at 00:00 hrs
+,,TOTAL_EXPORT - PV1 (kWh),Total generated energy units as at 1st of the month at 00:00 hrs
+,,TR1_TOTAL_IMPORT (kWh),Cumulative consumed energy units for Day Time
+,,TR2_TOTAL_IMPORT (kWh),Cumulative consumed energy units for Peak Time
+,,TR3_TOTAL_IMPORT (kWh),Cumulative consumed energy units for off - Peak Time
+,,TR1_TOTAL_EXPORT (kWh),Cumulative generated energy units for Day Time
+,,TR2_TOTAL_EXPORT (kWh),Cumulative generated energy units for Peak Time
+,,TR3_TOTAL_EXPORT (kWh),Cumulative generated energy units for off-Peak Time
+,,TR1_TOTAL_IMPORT - PV1 (kWh),Day time consumed energy units as at 1st of the given month at 00:00 hrs
+,,TR2_TOTAL_IMPORT - PV1 (kWh),Peak time consumed energy units as at 1st of the given month at 00:00 hrs
+,,TR3_TOTAL_IMPORT - PV1 (kWh),Off-Peak time consumed energy units as at 1st of the given month at 00:00 hrs
+,,TR1_TOTAL_EXPORT - PV1 (kWh),Day time generated energy units as at 1st of the given month at 00:00 hrs
+,,TR2_TOTAL_EXPORT - PV1 (kWh),Peak time generated energy units as at 1st of the given month at 00:00 hrs
+,,TR3_TOTAL_EXPORT - PV1 (kWh),Off-Peak time generated energy units as at 1st of the given month at 00:00 hrs
+,,PHASE_A_CURRENT (A),
+,,PHASE_A_VOLTAGE (V),
+,,FREQUENCY (Hz),
+,,PHASE_B_CURRENT (A),
+,,PHASE_B_VOLTAGE (V),
+,,PHASE_C_CURRENT (A),
+,,PHASE_C_VOLTAGE (V),

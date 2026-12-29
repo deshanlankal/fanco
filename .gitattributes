@@ -9,3 +9,5 @@
 *.xlsx binary
 *.png binary
 *.zip binary
+zenodo_dataset/raw/archive_parts/*.part filter=lfs diff=lfs merge=lfs -text
+zenodo_dataset/documentation/original/** -text -whitespace

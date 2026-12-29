@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite the original dataset creators when using this dataset or derived
+  analysis.
+type: dataset
+title: 'Residential Electricity Consumption: Dataset Combining Multi-round Longitudinal
+  Surveys and Energy Provider Data'
+authors:
+- family-names: Algama
+  given-names: Chanuka Ravishan
+  orcid: https://orcid.org/0009-0009-3808-2869
+- family-names: Fernando
+  given-names: Isuruni
+- family-names: Chandana
+  given-names: Merl
+- family-names: Ranage
+  given-names: Pasindu
+- family-names: Dissanayake
+  given-names: Dinithi
+- family-names: Ramos
+  given-names: Jesus
+- family-names: Amarasinghe
+  given-names: Kasun
+  orcid: https://orcid.org/0000-0002-5395-4575
+doi: 10.21227/n1dk-q860
+url: https://zenodo.org/records/15023048
+date-released: '2025-02-28'
+version: v1
+license: CC-BY-4.0
